@@ -1,0 +1,8 @@
+{
+  "id": "consultation_001",
+  "description": "我今年45岁，男的。这两天一直发烧，咳嗽还有黄痰，右边胸口深呼吸的时候有点疼。以前查出过糖尿病和高血压，现在吃着二甲双胍和赖诺普利，我对青霉素过敏。不知道是不是肺炎，想先问问。",
+  "follow_up_answer": "刚才量了体温38.8度，心率105，呼吸24，血氧94%。社区医院查了血常规，白细胞16.2，CRP 96，胸片说右下肺有炎症。",
+  "expected_diagnosis": "社区获得性肺炎",
+  "expected_icd10": "J18.9",
+  "input_type": "colloquial_consultation"
+}

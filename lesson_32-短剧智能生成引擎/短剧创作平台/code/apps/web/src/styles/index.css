@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* 中性灰阶为底，强调色只用于主操作与选中态；状态色统一降低饱和度。 */
+  --color-canvas: 247 248 250;
+  --color-surface: 255 255 255;
+  --color-subtle: 243 244 246;
+  --color-line: 226 229 234;
+  --color-ink: 31 35 41;
+  --color-muted: 90 98 112;
+  --color-faint: 138 144 153;
+  --color-accent: 43 92 230;
+  --color-accent-soft: 235 240 252;
+  --color-success: 63 122 75;
+  --color-warning: 168 118 24;
+  --color-danger: 166 63 63;
+  --color-info: 63 99 143;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: rgb(var(--color-canvas));
+  color: rgb(var(--color-ink));
+  font-family: theme('fontFamily.sans');
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--color-accent) / 0.55);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgb(var(--color-accent) / 0.16);
+}

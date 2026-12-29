@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect width="1200" height="780" fill="#F4F5F7"/>
+
+  <!-- 顶栏 -->
+  <rect x="24" y="24" width="1152" height="64" rx="12" fill="#FFFFFF" stroke="#DCE1E9"/>
+  <text x="50" y="62" font-size="18" font-weight="600" fill="#1F2329">短剧生产线</text>
+  <line x1="196" y1="42" x2="196" y2="70" stroke="#E3E7EE"/>
+  <rect x="212" y="40" width="116" height="32" rx="8" fill="#F2F4F7"/>
+  <text x="270" y="61" font-size="14" fill="#1F2329" text-anchor="middle">夜宴 ▾</text>
+
+  <text x="380" y="61" font-size="14" fill="#5A6270" text-anchor="middle">剧本</text>
+  <text x="444" y="61" font-size="14" fill="#5A6270" text-anchor="middle">角色</text>
+  <rect x="496" y="40" width="64" height="32" rx="8" fill="#EEF3FF"/>
+  <text x="528" y="61" font-size="14" font-weight="600" fill="#2B5CE6" text-anchor="middle">分镜</text>
+  <text x="612" y="61" font-size="14" fill="#5A6270" text-anchor="middle">视频</text>
+  <text x="676" y="61" font-size="14" fill="#5A6270" text-anchor="middle">画布</text>
+
+  <rect x="900" y="40" width="92" height="32" rx="8" fill="#FFFFFF" stroke="#D9DEE7"/>
+  <text x="946" y="61" font-size="13" fill="#1F2329" text-anchor="middle">素材库</text>
+  <rect x="1004" y="40" width="148" height="32" rx="8" fill="#F2F4F7"/>
+  <text x="1078" y="61" font-size="13" fill="#5A6270" text-anchor="middle">积分 1,280</text>
+
+  <!-- 左侧竖栏 -->
+  <rect x="24" y="104" width="88" height="516" rx="12" fill="#FFFFFF" stroke="#DCE1E9"/>
+
+  <rect x="58" y="136" width="20" height="20" rx="5" fill="none" stroke="#9AA1AC"/>
+  <line x1="63" y1="142" x2="73" y2="142" stroke="#9AA1AC" stroke-width="1.5"/>
+  <line x1="63" y1="146" x2="73" y2="146" stroke="#9AA1AC" stroke-width="1.5"/>
+  <line x1="63" y1="150" x2="73" y2="150" stroke="#9AA1AC" stroke-width="1.5"/>
+  <text x="68" y="174" font-size="12" fill="#5A6270" text-anchor="middle">剧本</text>
+
+  <circle cx="68" cy="206" r="10" fill="none" stroke="#9AA1AC"/>
+  <circle cx="68" cy="203" r="4" fill="none" stroke="#9AA1AC"/>
+  <text x="68" y="234" font-size="12" fill="#5A6270" text-anchor="middle">角色</text>
+
+  <rect x="36" y="246" width="64" height="56" rx="10" fill="#EEF3FF"/>
+  <rect x="60" y="256" width="7" height="7" rx="1.5" fill="none" stroke="#2B5CE6"/>
+  <rect x="69" y="256" width="7" height="7" rx="1.5" fill="none" stroke="#2B5CE6"/>
+  <rect x="60" y="265" width="7" height="7" rx="1.5" fill="none" stroke="#2B5CE6"/>
+  <rect x="69" y="265" width="7" height="7" rx="1.5" fill="none" stroke="#2B5CE6"/>
+  <text x="68" y="292" font-size="12" font-weight="600" fill="#2B5CE6" text-anchor="middle">分镜</text>
+
+  <rect x="58" y="316" width="20" height="20" rx="3" fill="none" stroke="#9AA1AC"/>
+  <polygon points="65,322 65,330 73,326" fill="none" stroke="#9AA1AC"/>
+  <text x="68" y="354" font-size="12" fill="#5A6270" text-anchor="middle">视频</text>
+
+  <circle cx="68" cy="382" r="4" fill="none" stroke="#9AA1AC"/>
+  <circle cx="78" cy="392" r="4" fill="none" stroke="#9AA1AC"/>
+  <line x1="71" y1="384" x2="75" y2="389" stroke="#9AA1AC"/>
+  <text x="68" y="414" font-size="12" fill="#5A6270" text-anchor="middle">画布</text>
+
+  <circle cx="68" cy="546" r="5" fill="none" stroke="#9AA1AC"/>
+  <circle cx="68" cy="546" r="1.6" fill="#9AA1AC"/>
+  <text x="68" y="574" font-size="12" fill="#5A6270" text-anchor="middle">设置</text>
+
+  <!-- 场景条 -->
+  <rect x="128" y="104" width="864" height="52" rx="10" fill="#FFFFFF" stroke="#DCE1E9"/>
+  <rect x="144" y="114" width="148" height="32" rx="16" fill="#EEF3FF"/>
+  <text x="218" y="135" font-size="13" fill="#2B5CE6" text-anchor="middle">01 凌晨出租车</text>
+  <rect x="300" y="114" width="120" height="32" rx="16" fill="#F2F4F7"/>
+  <text x="360" y="135" font-size="13" fill="#5A6270" text-anchor="middle">02 雨夜街头</text>
+  <rect x="428" y="114" width="120" height="32" rx="16" fill="#F2F4F7"/>
+  <text x="488" y="135" font-size="13" fill="#5A6270" text-anchor="middle">03 医院走廊</text>
+  <rect x="556" y="114" width="96" height="32" rx="16" fill="none" stroke="#C9D1DD" stroke-dasharray="4 3"/>
+  <text x="604" y="135" font-size="12" fill="#5A6270" text-anchor="middle">+ 新增场次</text>
+
+  <!-- 表格卡片 -->
+  <rect x="128" y="172" width="864" height="448" rx="10" fill="#FFFFFF" stroke="#DCE1E9"/>
+
+  <!-- 工具条 -->
+  <rect x="144" y="184" width="64" height="26" rx="13" fill="#EEF3FF"/>
+  <text x="176" y="201" font-size="12" fill="#2B5CE6" text-anchor="middle">全部</text>
+  <text x="240" y="201" font-size="12" fill="#5A6270" text-anchor="middle">未出图</text>
+  <text x="300" y="201" font-size="12" fill="#5A6270" text-anchor="middle">待审</text>
+  <text x="364" y="201" font-size="12" fill="#5A6270" text-anchor="middle">已锁定</text>
+  <text x="432" y="201" font-size="12" fill="#5A6270" text-anchor="middle">有视频</text>
+  <text x="900" y="201" font-size="12" fill="#5A6270" text-anchor="end">批量操作</text>
+  <text x="972" y="201" font-size="12" fill="#8A9099" text-anchor="end">表 / 画布</text>
+
+  <!-- 表头 -->
+  <rect x="129" y="214" width="862" height="32" fill="#FAFBFC"/>
+  <text x="150" y="235" font-size="12" fill="#8A9099">镜号</text>
+  <text x="206" y="235" font-size="12" fill="#8A9099">时间</text>
+  <text x="266" y="235" font-size="12" fill="#8A9099">关键帧 / 脚本</text>
+  <text x="358" y="235" font-size="12" fill="#8A9099">画面描述</text>
+  <text x="500" y="235" font-size="12" fill="#8A9099">台词</text>
+  <text x="596" y="235" font-size="12" fill="#8A9099">人物</text>
+  <text x="672" y="235" font-size="12" fill="#8A9099">镜头语言</text>
+  <text x="776" y="235" font-size="12" fill="#8A9099">视频 / 时长</text>
+  <text x="872" y="235" font-size="12" fill="#8A9099">操作</text>
+
+  <!-- 主行：分镜脚本 01（展开，无封面） -->
+  <text x="150" y="286" font-size="15" fill="#1F2329">01</text>
+  <text x="172" y="286" font-size="11" fill="#8A9099">▾</text>
+  <text x="266" y="276" font-size="12" fill="#3A4048">0-5s   老人把通知铺平，举手机拍下</text>
+  <text x="266" y="296" font-size="12" fill="#3A4048">5-12s  语音播报时间地点，老人点头</text>
+  <circle cx="608" cy="281" r="9.5" fill="#DCE3EE" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="630" cy="281" r="9.5" fill="#DCE3EE" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="652" cy="281" r="9.5" fill="#DCE3EE" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="672" y="276" font-size="12" fill="#3A4048">3 镜 · 12s</text>
+  <rect x="672" y="288" width="54" height="20" rx="10" fill="#FFF6E6" stroke="#F0D3A0"/>
+  <text x="699" y="302" font-size="10.5" fill="#A87618" text-anchor="middle">待审</text>
+  <rect x="776" y="262" width="64" height="36" rx="6" fill="none" stroke="#D5DBE4" stroke-dasharray="4 3"/>
+  <text x="808" y="285" font-size="11.5" fill="#9AA1AC" text-anchor="middle">待出图</text>
+  <text x="880" y="286" font-size="16" fill="#8A9099">⋯</text>
+
+  <!-- 子行 01-1 -->
+  <line x1="160" y1="316" x2="160" y2="526" stroke="#E3E7EE"/>
+  <text x="150" y="356" font-size="11.5" fill="#8A9099">01-1</text>
+  <text x="206" y="356" font-size="11.5" fill="#3A4048">0-5s</text>
+  <rect x="266" y="330" width="64" height="36" rx="4" fill="#E7EAF0"/>
+  <rect x="266" y="330" width="28" height="15" rx="3" fill="#2B5CE6"/>
+  <text x="280" y="341" font-size="9" fill="#FFFFFF" text-anchor="middle">首帧</text>
+  <rect x="334" y="339" width="18" height="18" rx="4" fill="none" stroke="#C9D1DD" stroke-dasharray="3 2"/>
+  <text x="343" y="352" font-size="13" fill="#8A9099" text-anchor="middle">+</text>
+  <text x="358" y="355" font-size="11.5" fill="#3A4048">老人把通知铺平</text>
+  <text x="500" y="355" font-size="11" fill="#5A6270">旁白：端午前夕</text>
+  <circle cx="606" cy="351" r="9.5" fill="#DCE3EE" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="628" cy="351" r="9.5" fill="none" stroke="#C9D1DD" stroke-dasharray="3 2"/>
+  <text x="672" y="346" font-size="11" fill="#3A4048">近景 · 俯视</text>
+  <text x="672" y="362" font-size="11" fill="#5A6270">推 · 单人</text>
+  <text x="780" y="355" font-size="12" fill="#3A4048">5s</text>
+  <text x="880" y="356" font-size="16" fill="#8A9099">⋯</text>
+
+  <!-- 子行 01-2 -->
+  <text x="150" y="426" font-size="11.5" fill="#8A9099">01-2</text>
+  <text x="206" y="426" font-size="11.5" fill="#3A4048">5-9s</text>
+  <rect x="266" y="400" width="64" height="36" rx="4" fill="#E7EAF0"/>
+  <rect x="266" y="400" width="28" height="15" rx="3" fill="#2B5CE6"/>
+  <text x="280" y="411" font-size="9" fill="#FFFFFF" text-anchor="middle">首帧</text>
+  <rect x="334" y="409" width="18" height="18" rx="4" fill="none" stroke="#C9D1DD" stroke-dasharray="3 2"/>
+  <text x="343" y="422" font-size="13" fill="#8A9099" text-anchor="middle">+</text>
+  <text x="358" y="425" font-size="11.5" fill="#3A4048">老人对手机发问</text>
+  <text x="500" y="425" font-size="11" fill="#5A6270">老人：明天几点</text>
+  <circle cx="606" cy="421" r="9.5" fill="#DCE3EE" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="628" cy="421" r="9.5" fill="none" stroke="#C9D1DD" stroke-dasharray="3 2"/>
+  <text x="672" y="416" font-size="11" fill="#3A4048">特写 · 平视</text>
+  <text x="672" y="432" font-size="11" fill="#5A6270">固定 · 单人</text>
+  <text x="780" y="425" font-size="12" fill="#3A4048">4s</text>
+  <text x="880" y="426" font-size="16" fill="#8A9099">⋯</text>
+
+  <!-- 子行 01-3（首帧生成中） -->
+  <text x="150" y="496" font-size="11.5" fill="#8A9099">01-3</text>
+  <text x="206" y="496" font-size="11.5" fill="#3A4048">9-12s</text>
+  <rect x="266" y="470" width="64" height="36" rx="4" fill="#F0F2F6" stroke="#D5DBE4"/>
+  <text x="298" y="492" font-size="10.5" fill="#2B5CE6" text-anchor="middle">生成中</text>
+  <rect x="334" y="479" width="18" height="18" rx="4" fill="none" stroke="#C9D1DD" stroke-dasharray="3 2"/>
+  <text x="343" y="492" font-size="13" fill="#8A9099" text-anchor="middle">+</text>
+  <text x="358" y="495" font-size="11.5" fill="#3A4048">老人点头收好手机</text>
+  <text x="500" y="495" font-size="11" fill="#5A6270">旁白：材料带齐</text>
+  <circle cx="606" cy="491" r="9.5" fill="#DCE3EE" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="628" cy="491" r="9.5" fill="none" stroke="#C9D1DD" stroke-dasharray="3 2"/>
+  <text x="672" y="486" font-size="11" fill="#3A4048">中景 · 平视</text>
+  <text x="672" y="502" font-size="11" fill="#5A6270">移 · 单人</text>
+  <text x="780" y="495" font-size="12" fill="#3A4048">3s</text>
+  <text x="880" y="496" font-size="16" fill="#8A9099">⋯</text>
+
+  <!-- 主行：分镜脚本 02（收起） -->
+  <line x1="148" y1="526" x2="972" y2="526" stroke="#EDF0F4"/>
+  <text x="150" y="566" font-size="15" fill="#1F2329">02</text>
+  <text x="172" y="566" font-size="11" fill="#8A9099">▸</text>
+  <text x="266" y="556" font-size="12" fill="#3A4048">雨夜街头，张强把伞递给张薇</text>
+  <text x="266" y="576" font-size="11" fill="#8A9099">收起状态，点镜号展开 3 个子分镜</text>
+  <circle cx="608" cy="561" r="9.5" fill="#DCE3EE" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="630" cy="561" r="9.5" fill="#DCE3EE" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="652" cy="561" r="9.5" fill="none" stroke="#C9D1DD" stroke-dasharray="3 2"/>
+  <text x="672" y="556" font-size="12" fill="#3A4048">4 镜 · 15s</text>
+  <rect x="672" y="568" width="62" height="20" rx="10" fill="#EFF7F0" stroke="#BBDCBE"/>
+  <text x="703" y="582" font-size="10.5" fill="#3F7A4B" text-anchor="middle">已出视频</text>
+  <rect x="776" y="542" width="64" height="36" rx="6" fill="#E7EAF0"/>
+  <polygon points="803,553 803,567 815,560" fill="#8A9099"/>
+  <text x="880" y="566" font-size="16" fill="#8A9099">⋯</text>
+
+  <!-- 状态条 -->
+  <line x1="129" y1="596" x2="991" y2="596" stroke="#EDF0F4"/>
+  <text x="150" y="612" font-size="11" fill="#7A8290">4 脚本 · 12 子分镜 · 已出图 9 · 已锁定 7 · 已出视频 1</text>
+  <text x="972" y="612" font-size="11" fill="#7A8290" text-anchor="end">预估剩余 320 点</text>
+
+  <!-- 右侧属性面板 -->
+  <rect x="1012" y="104" width="164" height="516" rx="12" fill="#FFFFFF" stroke="#DCE1E9"/>
+  <text x="1028" y="132" font-size="13" font-weight="600" fill="#1F2329">属性</text>
+  <text x="1028" y="152" font-size="11" fill="#8A9099">子分镜 01-2</text>
+  <line x1="1028" y1="164" x2="1160" y2="164" stroke="#EDF0F4"/>
+  <text x="1028" y="186" font-size="11" fill="#8A9099">首帧</text>
+  <rect x="1028" y="194" width="92" height="52" rx="4" fill="#E7EAF0"/>
+  <rect x="1028" y="194" width="28" height="15" rx="3" fill="#2B5CE6"/>
+  <text x="1042" y="205" font-size="9" fill="#FFFFFF" text-anchor="middle">首帧</text>
+  <text x="1028" y="272" font-size="11" fill="#8A9099">生图 Prompt</text>
+  <text x="1028" y="292" font-size="10.5" fill="#4A5260">老人手持手机坐在社区</text>
+  <text x="1028" y="309" font-size="10.5" fill="#4A5260">门口，暖白光，近景仰拍</text>
+  <text x="1028" y="326" font-size="10.5" fill="#4A5260">高细节，写实</text>
+  <text x="1144" y="326" font-size="10.5" fill="#2B5CE6" text-anchor="end">编辑</text>
+  <line x1="1028" y1="342" x2="1160" y2="342" stroke="#EDF0F4"/>
+  <text x="1028" y="364" font-size="11" fill="#8A9099">生成设置</text>
+  <text x="1028" y="384" font-size="11" fill="#3A4048">模型</text>
+  <text x="1144" y="384" font-size="11" fill="#5A6270" text-anchor="end">image-v3</text>
+  <text x="1028" y="404" font-size="11" fill="#3A4048">分辨率</text>
+  <text x="1144" y="404" font-size="11" fill="#5A6270" text-anchor="end">1080p</text>
+  <text x="1028" y="424" font-size="11" fill="#3A4048">人物相似度</text>
+  <text x="1144" y="424" font-size="11" fill="#5A6270" text-anchor="end">0.75</text>
+  <line x1="1028" y1="440" x2="1160" y2="440" stroke="#EDF0F4"/>
+  <text x="1028" y="462" font-size="11" fill="#8A9099">版本历史</text>
+  <rect x="1028" y="472" width="12" height="12" rx="2" fill="#DCE3EE"/>
+  <text x="1046" y="482" font-size="11" fill="#3A4048">v3 · 选用</text>
+  <rect x="1028" y="494" width="12" height="12" rx="2" fill="#F0F2F6"/>
+  <text x="1046" y="504" font-size="11" fill="#5A6270">v2</text>
+  <rect x="1028" y="516" width="12" height="12" rx="2" fill="#F0F2F6"/>
+  <text x="1046" y="526" font-size="11" fill="#5A6270">v1</text>
+  <rect x="1028" y="576" width="116" height="30" rx="6" fill="#2B5CE6"/>
+  <text x="1086" y="596" font-size="12" fill="#FFFFFF" text-anchor="middle">重抽首帧</text>
+
+  <!-- 说明 -->
+  <rect x="128" y="644" width="204" height="96" rx="10" fill="#EEF3FF" stroke="#B7C9F0"/>
+  <text x="146" y="672" font-size="12.5" font-weight="600" fill="#1F2329">主行 = 分镜脚本</text>
+  <text x="146" y="698" font-size="11" fill="#4A5260">一行一个视频片段</text>
+  <text x="146" y="720" font-size="11" fill="#4A5260">点镜号展开子行</text>
+
+  <rect x="348" y="644" width="204" height="96" rx="10" fill="#FFF6E6" stroke="#F0D3A0"/>
+  <text x="366" y="672" font-size="12.5" font-weight="600" fill="#1F2329">子行 = 子分镜</text>
+  <text x="366" y="698" font-size="11" fill="#4A5260">按 0-5s 时间段拆分</text>
+  <text x="366" y="720" font-size="11" fill="#4A5260">可增删改时间段</text>
+
+  <rect x="568" y="644" width="204" height="96" rx="10" fill="#F3EEFB" stroke="#D5C4EE"/>
+  <text x="586" y="672" font-size="12.5" font-weight="600" fill="#1F2329">首帧关键帧</text>
+  <text x="586" y="698" font-size="11" fill="#4A5260">分镜时自动写 Prompt</text>
+  <text x="586" y="720" font-size="11" fill="#4A5260">并出图，可再加关键帧</text>
+
+  <rect x="788" y="644" width="204" height="96" rx="10" fill="#EFF7F0" stroke="#BBDCBE"/>
+  <text x="806" y="672" font-size="12.5" font-weight="600" fill="#1F2329">素材库抽屉</text>
+  <text x="806" y="698" font-size="11" fill="#4A5260">顶栏或 A 键打开</text>
+  <text x="806" y="720" font-size="11" fill="#4A5260">拖图到格子即引用</text>
+</svg>

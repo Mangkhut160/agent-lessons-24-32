@@ -1,0 +1,10 @@
+# Add this entry to the Desktop profile's cordis.patch.yml.
+# Keep the real token in the local profile only. Never commit it.
+- id: mcp-manager
+  config:
+    servers:
+      mcd-mcp:
+        transport: streamable-http
+        url: "https://mcp.mcd.cn"
+        headers:
+          Authorization: "Bearer <YOUR_TOKEN>"

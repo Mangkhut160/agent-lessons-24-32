@@ -1,0 +1,13 @@
+var/
+node_modules/
+__pycache__/
+.pytest_cache/
+harness/evidence/
+dist/
+
+*.py[cod]
+.coverage
+htmlcov/
+.DS_Store
+.env
+.venv/

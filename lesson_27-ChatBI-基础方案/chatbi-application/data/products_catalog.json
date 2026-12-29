@@ -1,0 +1,163 @@
+{
+  "电子产品": {
+    "desc": "手机、电脑、平板、耳机等电子设备",
+    "brands": ["华为", "小米", "苹果", "OPPO", "vivo", "三星", "联想", "戴尔"],
+    "products": [
+      {"name": "智能手机 Pro Max", "min_price": 2999, "max_price": 6999},
+      {"name": "轻薄笔记本电脑", "min_price": 3999, "max_price": 8999},
+      {"name": "平板电脑 Air", "min_price": 1999, "max_price": 4999},
+      {"name": "无线蓝牙耳机", "min_price": 199, "max_price": 999},
+      {"name": "智能手表", "min_price": 599, "max_price": 2999},
+      {"name": "移动电源 20000mAh", "min_price": 79, "max_price": 299},
+      {"name": "机械键盘", "min_price": 199, "max_price": 899},
+      {"name": "无线鼠标", "min_price": 69, "max_price": 399},
+      {"name": "USB-C 扩展坞", "min_price": 99, "max_price": 499},
+      {"name": "27寸显示器", "min_price": 999, "max_price": 3999},
+      {"name": "智能音箱", "min_price": 199, "max_price": 999},
+      {"name": "运动相机", "min_price": 599, "max_price": 2999},
+      {"name": "固态硬盘 1TB", "min_price": 299, "max_price": 899},
+      {"name": "内存条 16GB", "min_price": 199, "max_price": 599},
+      {"name": "路由器 WiFi6", "min_price": 149, "max_price": 699}
+    ]
+  },
+  "服装": {
+    "desc": "男装、女装、童装、鞋帽等服饰用品",
+    "brands": ["优衣库", "ZARA", "H&M", "李宁", "安踏", "耐克", "阿迪达斯", "海澜之家"],
+    "products": [
+      {"name": "纯棉圆领T恤", "min_price": 49, "max_price": 299},
+      {"name": "修身牛仔裤", "min_price": 99, "max_price": 499},
+      {"name": "商务休闲衬衫", "min_price": 129, "max_price": 599},
+      {"name": "连帽卫衣", "min_price": 99, "max_price": 399},
+      {"name": "轻薄羽绒服", "min_price": 299, "max_price": 1299},
+      {"name": "运动跑鞋", "min_price": 199, "max_price": 899},
+      {"name": "真皮皮带", "min_price": 79, "max_price": 399},
+      {"name": "羊毛围巾", "min_price": 99, "max_price": 499},
+      {"name": "休闲西裤", "min_price": 129, "max_price": 499},
+      {"name": "棉麻连衣裙", "min_price": 99, "max_price": 499},
+      {"name": "儿童卡通套装", "min_price": 79, "max_price": 299},
+      {"name": "防晒衣", "min_price": 69, "max_price": 299},
+      {"name": "polo衫", "min_price": 89, "max_price": 399},
+      {"name": "工装短裤", "min_price": 69, "max_price": 259}
+    ]
+  },
+  "食品": {
+    "desc": "零食、饮料、生鲜、粮油等食品",
+    "brands": ["三只松鼠", "良品铺子", "百草味", "农夫山泉", "蒙牛", "伊利", "茅台", "五粮液"],
+    "products": [
+      {"name": "每日坚果礼盒 750g", "min_price": 59, "max_price": 199},
+      {"name": "进口牛奶 整箱24盒", "min_price": 49, "max_price": 129},
+      {"name": "有机大米 5kg", "min_price": 39, "max_price": 99},
+      {"name": "特级龙井茶叶 250g", "min_price": 99, "max_price": 599},
+      {"name": "混合水果干 500g", "min_price": 19, "max_price": 69},
+      {"name": "牛肉干 200g", "min_price": 29, "max_price": 99},
+      {"name": "橄榄油 1L", "min_price": 49, "max_price": 199},
+      {"name": "速溶咖啡 100条装", "min_price": 39, "max_price": 159},
+      {"name": "巧克力礼盒", "min_price": 29, "max_price": 199},
+      {"name": "蜂蜜 500g", "min_price": 29, "max_price": 129},
+      {"name": "红酒 750ml", "min_price": 59, "max_price": 499},
+      {"name": "方便面 整箱", "min_price": 29, "max_price": 79},
+      {"name": "蛋白粉 900g", "min_price": 99, "max_price": 399},
+      {"name": "矿泉水 24瓶装", "min_price": 19, "max_price": 49}
+    ]
+  },
+  "家居": {
+    "desc": "家具、家纺、厨具、日用品等家居用品",
+    "brands": ["宜家", "无印良品", "九阳", "美的", "格力", "苏泊尔", "科沃斯", "戴森"],
+    "products": [
+      {"name": "四件套纯棉床品", "min_price": 199, "max_price": 799},
+      {"name": "智能扫地机器人", "min_price": 999, "max_price": 3999},
+      {"name": "不粘锅 32cm", "min_price": 79, "max_price": 399},
+      {"name": "落地台灯", "min_price": 99, "max_price": 499},
+      {"name": "记忆棉枕头", "min_price": 69, "max_price": 299},
+      {"name": "空气净化器", "min_price": 699, "max_price": 2999},
+      {"name": "电热水壶", "min_price": 69, "max_price": 299},
+      {"name": "收纳箱 3件套", "min_price": 39, "max_price": 159},
+      {"name": "遮光窗帘 2片装", "min_price": 99, "max_price": 399},
+      {"name": "实木书架", "min_price": 299, "max_price": 1299},
+      {"name": "陶瓷餐具套装", "min_price": 99, "max_price": 499},
+      {"name": "浴室置物架", "min_price": 49, "max_price": 199},
+      {"name": "空调被", "min_price": 79, "max_price": 299},
+      {"name": "垃圾桶 分类款", "min_price": 39, "max_price": 159}
+    ]
+  },
+  "美妆": {
+    "desc": "护肤品、彩妆、个护等美妆产品",
+    "brands": ["兰蔻", "雅诗兰黛", "欧莱雅", "资生堂", "SK-II", "完美日记", "花西子", "百雀羚"],
+    "products": [
+      {"name": "保湿面霜 50ml", "min_price": 99, "max_price": 599},
+      {"name": "精华液 30ml", "min_price": 129, "max_price": 899},
+      {"name": "防晒霜 SPF50", "min_price": 69, "max_price": 299},
+      {"name": "口红套装", "min_price": 99, "max_price": 499},
+      {"name": "洗面奶 150ml", "min_price": 29, "max_price": 199},
+      {"name": "面膜 20片装", "min_price": 49, "max_price": 299},
+      {"name": "眼影盘 12色", "min_price": 79, "max_price": 399},
+      {"name": "卸妆水 500ml", "min_price": 39, "max_price": 159},
+      {"name": "香水 50ml", "min_price": 199, "max_price": 999},
+      {"name": "护手霜套装", "min_price": 29, "max_price": 129},
+      {"name": "眉笔 3支装", "min_price": 19, "max_price": 79},
+      {"name": "粉底液 30ml", "min_price": 99, "max_price": 499},
+      {"name": "身体乳 400ml", "min_price": 39, "max_price": 199},
+      {"name": "洗发水 750ml", "min_price": 29, "max_price": 129}
+    ]
+  },
+  "运动": {
+    "desc": "运动器材、户外装备、健身用品等",
+    "brands": ["迪卡侬", "耐克", "阿迪达斯", "李宁", "安踏", "特步", "骆驼", "探路者"],
+    "products": [
+      {"name": "瑜伽垫 加厚款", "min_price": 49, "max_price": 199},
+      {"name": "跑步机 家用折叠", "min_price": 1999, "max_price": 5999},
+      {"name": "哑铃套装 20kg", "min_price": 99, "max_price": 499},
+      {"name": "登山背包 50L", "min_price": 199, "max_price": 699},
+      {"name": "运动水壶 1L", "min_price": 29, "max_price": 99},
+      {"name": "弹力带 5件套", "min_price": 19, "max_price": 79},
+      {"name": "跳绳 计数款", "min_price": 19, "max_price": 69},
+      {"name": "帐篷 双人款", "min_price": 299, "max_price": 999},
+      {"name": "骑行头盔", "min_price": 99, "max_price": 399},
+      {"name": "护膝 一对装", "min_price": 29, "max_price": 129},
+      {"name": "羽毛球拍 双拍", "min_price": 79, "max_price": 399},
+      {"name": "篮球 7号", "min_price": 49, "max_price": 199},
+      {"name": "速干T恤", "min_price": 49, "max_price": 199},
+      {"name": "运动短裤", "min_price": 39, "max_price": 159}
+    ]
+  },
+  "图书": {
+    "desc": "文学、教育、科技、经管等各类图书",
+    "brands": ["人民文学出版社", "中信出版社", "机械工业出版社", "清华大学出版社", "北京大学出版社"],
+    "products": [
+      {"name": "Python编程从入门到实践", "min_price": 39, "max_price": 89},
+      {"name": "三体 全集", "min_price": 49, "max_price": 139},
+      {"name": "经济学原理", "min_price": 39, "max_price": 99},
+      {"name": "人类简史", "min_price": 29, "max_price": 79},
+      {"name": "小王子 精装版", "min_price": 19, "max_price": 59},
+      {"name": "考研英语真题", "min_price": 29, "max_price": 79},
+      {"name": "深度学习入门", "min_price": 49, "max_price": 129},
+      {"name": "明朝那些事儿 全集", "min_price": 99, "max_price": 299},
+      {"name": "JavaScript高级程序设计", "min_price": 49, "max_price": 129},
+      {"name": "百年孤独", "min_price": 29, "max_price": 69},
+      {"name": "刻意练习", "min_price": 19, "max_price": 49},
+      {"name": "数据密集型应用设计", "min_price": 69, "max_price": 139},
+      {"name": "红楼梦 注释版", "min_price": 19, "max_price": 59},
+      {"name": "原则", "min_price": 39, "max_price": 89}
+    ]
+  },
+  "母婴": {
+    "desc": "奶粉、纸尿裤、玩具、童装等母婴用品",
+    "brands": ["飞鹤", "爱他美", "花王", "好奇", "乐高", "费雪", "巴拉巴拉", "贝亲"],
+    "products": [
+      {"name": "婴儿奶粉 3段 900g", "min_price": 159, "max_price": 499},
+      {"name": "纸尿裤 L码 76片", "min_price": 89, "max_price": 259},
+      {"name": "积木拼装玩具", "min_price": 49, "max_price": 399},
+      {"name": "婴儿推车 轻便折叠", "min_price": 499, "max_price": 1999},
+      {"name": "儿童安全座椅", "min_price": 599, "max_price": 2999},
+      {"name": "婴儿湿巾 80抽x6", "min_price": 29, "max_price": 79},
+      {"name": "儿童绘本 10册", "min_price": 39, "max_price": 129},
+      {"name": "学步鞋", "min_price": 49, "max_price": 199},
+      {"name": "婴儿浴盆", "min_price": 49, "max_price": 199},
+      {"name": "儿童书包", "min_price": 69, "max_price": 299},
+      {"name": "奶瓶 240ml", "min_price": 39, "max_price": 159},
+      {"name": "儿童保温杯", "min_price": 49, "max_price": 159},
+      {"name": "婴儿连体衣 3件装", "min_price": 59, "max_price": 199},
+      {"name": "安抚奶嘴", "min_price": 19, "max_price": 69}
+    ]
+  }
+}

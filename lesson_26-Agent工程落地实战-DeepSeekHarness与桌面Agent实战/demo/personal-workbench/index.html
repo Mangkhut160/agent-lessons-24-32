@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一人公司工作台 · AI 学习与内容创作</title>
+<style>
+  :root {
+    --bg: #f4f6fb;
+    --card: #ffffff;
+    --ink: #1d2540;
+    --ink-2: #46506d;
+    --muted: #8a93ad;
+    --line: #e8ecf5;
+    --purple: #6c5ce7;
+    --purple-soft: #f0edff;
+    --blue: #3b82f6;
+    --blue-soft: #e9f2ff;
+    --green: #16a34a;
+    --green-soft: #e8f8ee;
+    --orange: #ea8a24;
+    --orange-soft: #fff2e3;
+    --red: #e05260;
+    --red-soft: #fdecef;
+    --teal: #0d9488;
+    --teal-soft: #e5f7f4;
+    --shadow: 0 6px 24px rgba(29, 37, 64, .06);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  a { color: inherit; text-decoration: none; }
+  .icon { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .icon.sm { width: 14px; height: 14px; }
+  .app { max-width: 1360px; margin: 0 auto; padding: 26px 26px 46px; }
+
+  /* 顶部 */
+  .topbar {
+    position: relative;
+    overflow: hidden;
+    display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    padding: 22px 28px;
+    border-radius: 20px;
+    background: linear-gradient(118deg, #6c5ce7 0%, #7c6df0 46%, #59a5f7 100%);
+    color: #fff;
+    box-shadow: 0 12px 30px rgba(108, 92, 231, .22);
+  }
+  .topbar::before, .topbar::after {
+    content: ""; position: absolute; border-radius: 50%;
+    background: rgba(255,255,255,.12); pointer-events: none;
+  }
+  .topbar::before { width: 260px; height: 260px; right: 210px; top: -170px; }
+  .topbar::after { width: 180px; height: 180px; right: -60px; bottom: -110px; }
+  .brand { display: flex; align-items: center; gap: 14px; position: relative; z-index: 1; }
+  .logo {
+    width: 46px; height: 46px; border-radius: 13px; flex: none;
+    display: grid; place-items: center;
+    background: rgba(255,255,255,.2); border: 1px solid rgba(255,255,255,.3);
+  }
+  .logo .icon { width: 24px; height: 24px; }
+  .brand h1 { margin: 0; font-size: 21px; letter-spacing: .5px; font-weight: 700; }
+  .brand p { margin: 2px 0 0; font-size: 12px; opacity: .82; letter-spacing: 1.2px; }
+  .topbar-right { display: flex; align-items: center; gap: 16px; position: relative; z-index: 1; }
+  .datebox { text-align: right; line-height: 1.4; }
+  .datebox strong { display: block; font-size: 14px; font-weight: 600; }
+  .datebox span { font-size: 12px; opacity: .8; font-variant-numeric: tabular-nums; }
+  .top-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 12px; border-radius: 9px;
+    border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.14);
+    color: #fff; font-size: 12px; transition: background .2s;
+  }
+  .top-btn:hover { background: rgba(255,255,255,.26); }
+
+  /* 概览条 */
+  .overview {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0;
+  }
+  .stat {
+    background: var(--card); border: 1px solid var(--line); border-radius: 13px;
+    padding: 14px 16px; box-shadow: var(--shadow);
+    display: flex; align-items: center; gap: 12px;
+  }
+  .stat-mark { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; flex: none; }
+  .stat-mark .icon { width: 18px; height: 18px; }
+  .stat-info { min-width: 0; }
+  .stat-info b { display: block; font-size: 19px; line-height: 1.25; font-variant-numeric: tabular-nums; }
+  .stat-info span { font-size: 11px; color: var(--muted); }
+
+  /* 卡片网格 */
+  .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    box-shadow: var(--shadow); padding: 20px; min-width: 0;
+    display: flex; flex-direction: column;
+  }
+  .span-5 { grid-column: span 5; }
+  .span-7 { grid-column: span 7; }
+  .span-6 { grid-column: span 6; }
+  .card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+  .card-title { display: flex; align-items: center; gap: 9px; }
+  .card-title .mark { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; flex: none; }
+  .card-title .mark .icon { width: 17px; height: 17px; }
+  .card-title h2 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: .2px; }
+  .card-meta { font-size: 11px; color: var(--muted); }
+  .m-purple { background: var(--purple-soft); color: var(--purple); }
+  .m-blue { background: var(--blue-soft); color: var(--blue); }
+  .m-green { background: var(--green-soft); color: var(--green); }
+  .m-orange { background: var(--orange-soft); color: var(--orange); }
+  .m-red { background: var(--red-soft); color: var(--red); }
+  .m-teal { background: var(--teal-soft); color: var(--teal); }
+
+  /* 通用控件 */
+  .field-label { display: block; font-size: 11px; color: var(--muted); margin-bottom: 6px; letter-spacing: .3px; }
+  input[type=text], input[type=url], textarea, select {
+    width: 100%; border: 1px solid var(--line); background: #fbfcff;
+    border-radius: 9px; padding: 9px 11px; outline: none; transition: border .18s, box-shadow .18s;
+  }
+  input:focus, textarea:focus, select:focus { border-color: #b9aef8; box-shadow: 0 0 0 3px rgba(108,92,231,.1); }
+  textarea { resize: vertical; line-height: 1.65; }
+  select { appearance: none; padding-right: 28px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238a93ad' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 9px center; }
+  .btn {
+    border: 0; border-radius: 9px; padding: 9px 14px; font-size: 13px; font-weight: 600;
+    background: var(--purple); color: #fff; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    transition: filter .18s, transform .18s; white-space: nowrap;
+  }
+  .btn:hover { filter: brightness(1.07); }
+  .btn:active { transform: translateY(1px); }
+  .btn.soft { background: var(--purple-soft); color: var(--purple); }
+  .btn.ghost { background: #f5f7fc; color: var(--ink-2); border: 1px solid var(--line); }
+  .icon-btn {
+    border: 0; background: transparent; color: var(--muted); border-radius: 7px;
+    width: 26px; height: 26px; display: inline-grid; place-items: center; flex: none; transition: background .18s, color .18s;
+  }
+  .icon-btn:hover { background: var(--red-soft); color: var(--red); }
+  .empty { color: var(--muted); font-size: 12px; text-align: center; padding: 24px 8px; border: 1px dashed var(--line); border-radius: 10px; }
+
+  /* 今日焦点 */
+  .focus-quote {
+    margin-top: 14px; padding: 11px 13px; border-radius: 10px;
+    background: linear-gradient(90deg, var(--purple-soft), #f7f9ff);
+    color: var(--ink-2); font-size: 12px; border-left: 3px solid var(--purple);
+  }
+  .focus-row { display: grid; grid-template-columns: 128px 1fr; gap: 16px; margin-top: 14px; align-items: end; }
+  .progress-top { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+  .progress-top strong { color: var(--purple); font-size: 13px; }
+  .progress { height: 8px; border-radius: 99px; background: #eef1f8; overflow: hidden; margin: 7px 0 4px; }
+  .progress i { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, var(--purple), #8f9bfa); transition: width .35s; }
+  .progress small { font-size: 11px; color: var(--muted); }
+
+  /* 待办 */
+  .add-row { display: flex; gap: 8px; }
+  .add-row input { flex: 1; min-width: 0; }
+  .add-row select { width: 84px; flex: none; }
+  .filters { display: flex; gap: 6px; margin: 13px 0 8px; }
+  .filter-btn { border: 0; background: transparent; color: var(--muted); border-radius: 7px; padding: 4px 10px; font-size: 12px; }
+  .filter-btn:hover { background: #f5f7fc; }
+  .filter-btn.active { background: var(--purple-soft); color: var(--purple); font-weight: 600; }
+  .list { list-style: none; margin: 0; padding: 0; max-height: 330px; overflow: auto; }
+  .todo-item, .topic-item {
+    display: flex; align-items: center; gap: 10px; padding: 9px 4px;
+    border-bottom: 1px solid var(--line);
+  }
+  .todo-item:last-child, .topic-item:last-child { border-bottom: 0; }
+  .checkbox {
+    width: 18px; height: 18px; border-radius: 6px; border: 1.6px solid #c8d0e2; background: #fff;
+    flex: none; display: grid; place-items: center; padding: 0; color: #fff; transition: all .18s;
+  }
+  .checkbox:hover { border-color: var(--purple); }
+  .checkbox.done { background: var(--green); border-color: var(--green); }
+  .checkbox .icon { width: 12px; height: 12px; stroke-width: 2.6; opacity: 0; }
+  .checkbox.done .icon { opacity: 1; }
+  .item-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+  .todo-item.done .item-text { color: var(--muted); text-decoration: line-through; }
+  .tag { font-size: 10px; padding: 2px 7px; border-radius: 99px; flex: none; }
+  .tag.high { background: var(--red-soft); color: var(--red); }
+  .tag.mid { background: var(--orange-soft); color: var(--orange); }
+  .tag.low { background: var(--blue-soft); color: var(--blue); }
+  .list-foot { margin-top: 10px; font-size: 11px; color: var(--muted); display: flex; justify-content: space-between; }
+
+  /* 选题池 */
+  .topic-item { align-items: flex-start; }
+  .topic-body { flex: 1; min-width: 0; }
+  .topic-title { font-weight: 600; overflow-wrap: anywhere; }
+  .topic-sub { display: flex; align-items: center; gap: 7px; margin-top: 4px; }
+  .chip { font-size: 10px; background: #f1f4fa; color: var(--ink-2); padding: 2px 7px; border-radius: 5px; }
+  .topic-status { width: 96px; flex: none; font-size: 11px; padding: 5px 22px 5px 8px; border-radius: 7px; border: 1px solid var(--line); background: #fbfcff; }
+  .toolbar { display: flex; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+  .toolbar select { width: 132px; font-size: 12px; padding-top: 6px; padding-bottom: 6px; }
+
+  /* 习惯打卡 */
+  .week-nav { display: flex; align-items: center; gap: 6px; }
+  .week-nav .icon-btn { border: 1px solid var(--line); background: #fbfcff; }
+  .week-nav .icon-btn:hover { border-color: var(--purple); background: var(--purple-soft); color: var(--purple); }
+  .week-label { font-size: 11px; color: var(--ink-2); min-width: 112px; text-align: center; font-variant-numeric: tabular-nums; }
+  .habit-grid { display: grid; gap: 6px; }
+  .habit-row { display: grid; grid-template-columns: minmax(112px, 1.5fr) repeat(7, minmax(30px, 1fr)) 50px; gap: 6px; align-items: center; }
+  .habit-head { font-size: 10px; color: var(--muted); text-align: center; padding-bottom: 3px; }
+  .habit-head b { display: block; color: var(--ink-2); font-size: 11px; font-weight: 600; }
+  .habit-name { font-size: 12px; display: flex; align-items: center; gap: 2px; min-width: 0; }
+  .habit-name span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .habit-name .icon-btn { width: 20px; height: 20px; opacity: .5; }
+  .habit-cell {
+    height: 30px; border-radius: 8px; border: 1px solid var(--line); background: #fafbfe;
+    color: transparent; display: grid; place-items: center; padding: 0; transition: all .16s;
+  }
+  .habit-cell:hover { border-color: #b9aef8; background: var(--purple-soft); }
+  .habit-cell.on { background: var(--green); border-color: var(--green); color: #fff; }
+  .habit-cell .icon { width: 14px; height: 14px; stroke-width: 2.8; }
+  .streak { font-size: 10px; color: var(--muted); text-align: center; white-space: nowrap; }
+  .habit-add { display: flex; gap: 8px; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line); }
+  .habit-add input { flex: 1; min-width: 0; font-size: 12px; padding: 7px 10px; }
+  .habit-add .btn { padding: 7px 11px; font-size: 12px; }
+
+  /* AI 指令 */
+  .prompt-filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .prompt-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-height: 340px; overflow: auto; padding-right: 2px; }
+  .prompt-item { border: 1px solid var(--line); border-radius: 11px; padding: 12px; background: #fcfdff; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .prompt-top { display: flex; align-items: center; gap: 7px; }
+  .prompt-top b { font-size: 12px; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .prompt-text { font-size: 11px; color: var(--ink-2); line-height: 1.6; white-space: pre-wrap; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .prompt-foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
+  .prompt-tag { font-size: 10px; color: var(--purple); background: var(--purple-soft); padding: 2px 7px; border-radius: 5px; }
+  .copy-btn { border: 0; background: var(--purple); color: #fff; border-radius: 7px; font-size: 11px; padding: 5px 9px; display: inline-flex; gap: 5px; align-items: center; }
+  .copy-btn:hover { filter: brightness(1.08); }
+  .prompt-form { display: none; gap: 8px; margin-bottom: 12px; padding: 12px; border-radius: 10px; background: #f7f8fd; border: 1px solid var(--line); }
+  .prompt-form.show { display: grid; }
+  .prompt-form input, .prompt-form textarea { font-size: 12px; }
+
+  /* 工具入口 */
+  .tool-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .tool-tile { position: relative; }
+  .tool-link {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+    border: 1px solid var(--line); border-radius: 11px; padding: 14px 6px; background: #fcfdff;
+    transition: transform .18s, border-color .18s, box-shadow .18s; text-align: center;
+  }
+  .tool-link:hover { transform: translateY(-2px); border-color: #c9c0fa; box-shadow: 0 6px 16px rgba(108,92,231,.1); }
+  .tool-mark { width: 34px; height: 34px; border-radius: 10px; color: #fff; font-size: 13px; font-weight: 700; display: grid; place-items: center; }
+  .tool-name { font-size: 11px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tool-del { position: absolute; top: 5px; right: 5px; opacity: 0; background: #fff; border: 1px solid var(--line); }
+  .tool-tile:hover .tool-del { opacity: 1; }
+  .tool-add { display: flex; gap: 8px; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line); }
+  .tool-add input { flex: 1; min-width: 0; font-size: 12px; padding: 7px 10px; }
+  .tool-add .btn { padding: 7px 11px; font-size: 12px; }
+
+  footer { text-align: center; color: var(--muted); font-size: 11px; margin-top: 26px; }
+  #toast {
+    position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px);
+    background: #1d2540; color: #fff; padding: 10px 18px; border-radius: 10px;
+    font-size: 12px; opacity: 0; pointer-events: none; transition: all .24s; z-index: 99;
+    box-shadow: 0 8px 24px rgba(0,0,0,.16);
+  }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 1080px) {
+    .span-5, .span-7, .span-6 { grid-column: span 12; }
+    .overview { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 680px) {
+    .app { padding: 14px 12px 34px; }
+    .topbar { padding: 18px; flex-wrap: wrap; }
+    .datebox { text-align: left; }
+    .overview { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .stat { padding: 11px; }
+    .card { padding: 16px; }
+    .prompt-list, .tool-grid { grid-template-columns: 1fr 1fr; }
+    .focus-row { grid-template-columns: 1fr; }
+    .habit-row { grid-template-columns: 92px repeat(7, minmax(22px,1fr)) 34px; gap: 3px; }
+    .habit-name { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 17l.7 1.8L21.5 19.5l-1.8.7L19 22l-.7-1.8-1.8-.7 1.8-.7L19 17z"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></symbol>
+</svg>
+
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo"><svg class="icon"><use href="#i-spark"/></svg></div>
+      <div>
+        <h1>一人公司工作台</h1>
+        <p>AI 学习 · 内容创作 · 持续复利</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="datebox">
+        <strong id="todayDate">—</strong>
+        <span id="todayClock">—</span>
+      </div>
+      <button class="top-btn" id="resetBtn" title="清除全部本地数据并恢复默认内容">
+        <svg class="icon sm"><use href="#i-refresh"/></svg>重置数据
+      </button>
+    </div>
+  </header>
+
+  <div class="overview">
+    <div class="stat"><div class="stat-mark m-purple"><svg class="icon"><use href="#i-target"/></svg></div><div class="stat-info"><b id="statFocus">0</b><span>今日焦点字数</span></div></div>
+    <div class="stat"><div class="stat-mark m-blue"><svg class="icon"><use href="#i-list"/></svg></div><div class="stat-info"><b id="statTodo">0/0</b><span>待办完成</span></div></div>
+    <div class="stat"><div class="stat-mark m-orange"><svg class="icon"><use href="#i-bulb"/></svg></div><div class="stat-info"><b id="statTopic">0</b><span>选题池储备</span></div></div>
+    <div class="stat"><div class="stat-mark m-green"><svg class="icon"><use href="#i-calendar"/></svg></div><div class="stat-info"><b id="statHabit">0/0</b><span>本周打卡</span></div></div>
+  </div>
+
+  <main class="grid">
+    <!-- 今日焦点 -->
+    <section class="card span-5">
+      <div class="card-head">
+        <div class="card-title"><span class="mark m-purple"><svg class="icon"><use href="#i-target"/></svg></span><h2>今日焦点</h2></div>
+        <span class="card-meta">一次只做好一件事</span>
+      </div>
+      <label class="field-label" for="focusText">今天最重要的一件事</label>
+      <textarea id="focusText" rows="3" placeholder="例如：完成《AI 工具入门》初稿，并发布到小红书"></textarea>
+      <div class="focus-row">
+        <div>
+          <label class="field-label" for="focusMood">今日状态</label>
+          <select id="focusMood">
+            <option value="high">高能 · 适合攻坚</option>
+            <option value="steady" selected>平稳 · 稳定输出</option>
+            <option value="low">低电量 · 轻量推进</option>
+          </select>
+        </div>
+        <div>
+          <div class="progress-top"><span>今日完成度</span><strong id="focusPercent">0%</strong></div>
+          <div class="progress"><i id="focusBar"></i></div>
+          <small id="focusDetail">0 / 0 项待办已完成</small>
+        </div>
+      </div>
+      <div class="focus-quote" id="focusQuote">保持专注，复利会替你说话。</div>
+    </section>
+
+    <!-- 待办清单 -->
+    <section class="card span-7">
+      <div class="card-head">
+        <div class="card-title"><span class="mark m-blue"><svg class="icon"><use href="#i-list"/></svg></span><h2>待办清单</h2></div>
+        <span class="card-meta">先做重要的事</span>
+      </div>
+      <form class="add-row" id="todoForm">
+        <input type="text" id="todoInput" placeholder="添加一项待办，按回车确认" maxlength="120" autocomplete="off">
+        <select id="todoPriority" aria-label="优先级"><option value="high">高</option><option value="mid" selected>中</option><option value="low">低</option></select>
+        <button class="btn" type="submit"><svg class="icon sm"><use href="#i-plus"/></svg>添加</button>
+      </form>
+      <div class="filters" id="todoFilters">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="active">待办</button>
+        <button class="filter-btn" data-filter="done">已完成</button>
+      </div>
+      <ul class="list" id="todoList"></ul>
+      <div class="list-foot"><span id="todoCount">共 0 项</span><span>点击圆圈切换完成状态</span></div>
+    </section>
+
+    <!-- 内容选题池 -->
+    <section class="card span-6">
+      <div class="card-head">
+        <div class="card-title"><span class="mark m-orange"><svg class="icon"><use href="#i-bulb"/></svg></span><h2>内容选题池</h2></div>
+        <span class="card-meta">灵感不丢，内容不断</span>
+      </div>
+      <form class="add-row" id="topicForm" style="margin-bottom:12px">
+        <input type="text" id="topicInput" placeholder="记录一个新选题" maxlength="100" autocomplete="off">
+        <select id="topicPlatform" aria-label="发布平台"><option>小红书</option><option>公众号</option><option>视频号</option><option>抖音</option><option>B站</option><option>知乎</option><option>其他</option></select>
+        <button class="btn soft" type="submit"><svg class="icon sm"><use href="#i-plus"/></svg>收集</button>
+      </form>
+      <div class="toolbar"><span class="field-label" style="margin:0">按状态筛选</span><select id="topicFilter"><option value="all">全部状态</option><option value="idea">灵感</option><option value="outline">大纲</option><option value="writing">创作中</option><option value="published">已发布</option></select></div>
+      <ul class="list" id="topicList"></ul>
+    </section>
+
+    <!-- 每周习惯打卡 -->
+    <section class="card span-6">
+      <div class="card-head">
+        <div class="card-title"><span class="mark m-green"><svg class="icon"><use href="#i-calendar"/></svg></span><h2>每周习惯打卡</h2></div>
+        <div class="week-nav">
+          <button class="icon-btn" id="weekPrev" aria-label="上一周"><svg class="icon sm"><use href="#i-left"/></svg></button>
+          <span class="week-label" id="weekLabel">—</span>
+          <button class="icon-btn" id="weekNext" aria-label="下一周"><svg class="icon sm"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="habit-grid" id="habitGrid"></div>
+      <form class="habit-add" id="habitForm">
+        <input type="text" id="habitInput" placeholder="新增一个习惯，例如：输出 1 条短视频" maxlength="30" autocomplete="off">
+        <button class="btn ghost" type="submit"><svg class="icon sm"><use href="#i-plus"/></svg>新增习惯</button>
+      </form>
+    </section>
+
+    <!-- AI 快捷指令 -->
+    <section class="card span-6">
+      <div class="card-head">
+        <div class="card-title"><span class="mark m-red"><svg class="icon"><use href="#i-bolt"/></svg></span><h2>AI 快捷指令</h2></div>
+        <button class="btn soft" id="promptToggle" style="padding:6px 10px;font-size:11px"><svg class="icon sm"><use href="#i-plus"/></svg>自定义</button>
+      </div>
+      <form class="prompt-form" id="promptForm">
+        <input type="text" id="promptTitle" placeholder="指令名称，例如：小红书标题工厂" maxlength="30">
+        <textarea id="promptBody" rows="2" placeholder="输入完整提示词，可包含 {主题} 等占位符"></textarea>
+        <button class="btn" type="submit" style="justify-self:start">保存指令</button>
+      </form>
+      <div class="prompt-filters" id="promptFilters">
+        <button class="filter-btn active" data-tag="all">全部</button>
+        <button class="filter-btn" data-tag="标题">标题</button>
+        <button class="filter-btn" data-tag="改写">改写</button>
+        <button class="filter-btn" data-tag="脚本">脚本</button>
+        <button class="filter-btn" data-tag="复盘">复盘</button>
+      </div>
+      <div class="prompt-list" id="promptList"></div>
+    </section>
+
+    <!-- 常用工具入口 -->
+    <section class="card span-6">
+      <div class="card-head">
+        <div class="card-title"><span class="mark m-teal"><svg class="icon"><use href="#i-grid"/></svg></span><h2>常用工具入口</h2></div>
+        <span class="card-meta">点击在新标签页打开</span>
+      </div>
+      <div class="tool-grid" id="toolGrid"></div>
+      <form class="tool-add" id="toolForm">
+        <input type="text" id="toolName" placeholder="工具名称" maxlength="20" autocomplete="off">
+        <input type="url" id="toolUrl" placeholder="https://..." autocomplete="off">
+        <button class="btn ghost" type="submit"><svg class="icon sm"><use href="#i-plus"/></svg>添加</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>数据仅保存在本机浏览器 localStorage 中 · 一人公司，也可以是一座城堡</footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var KEY = 'oneperson-workbench-v1';
+  var $ = function (s) { return document.querySelector(s); };
+  var weekNames = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
+  var dayNames = ['周一', '周二', '周三', '周四', '周五', '周六', '周日'];
+  var statusMap = { idea: '灵感', outline: '大纲', writing: '创作中', published: '已发布' };
+  var priorityMap = { high: '高', mid: '中', low: '低' };
+  var palette = ['#6c5ce7', '#3b82f6', '#16a34a', '#ea8a24', '#e05260', '#0d9488'];
+
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+  function iso(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function todayISO() { return iso(new Date()); }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function icon(id, cls) { return '<svg class="icon ' + (cls || '') + '"><use href="#' + id + '"/></svg>'; }
+  function mondayOf(date) {
+    var d = new Date(date.getTime());
+    var offset = (d.getDay() + 6) % 7;
+    d.setDate(d.getDate() - offset);
+    d.setHours(0, 0, 0, 0);
+    return d;
+  }
+  function addDays(date, n) {
+    var d = new Date(date.getTime());
+    d.setDate(d.getDate() + n);
+    return d;
+  }
+
+  function defaults() {
+    return {
+      focus: { text: '', mood: 'steady' },
+      todos: [
+        { id: uid(), text: '梳理本周 AI 学习主题与资料', priority: 'high', done: false },
+        { id: uid(), text: '产出 1 篇内容初稿', priority: 'mid', done: false },
+        { id: uid(), text: '复盘今天学到的 3 个要点', priority: 'low', done: true }
+      ],
+      topics: [
+        { id: uid(), title: '我用 AI 把周报时间压缩到 10 分钟', platform: '小红书', status: 'idea' },
+        { id: uid(), title: '一人公司如何搭建自己的内容流水线', platform: '公众号', status: 'outline' },
+        { id: uid(), title: '5 个适合创作者的 AI 提示词模板', platform: '知乎', status: 'writing' }
+      ],
+      habits: [
+        { id: 'h1', name: '阅读 30 分钟' },
+        { id: 'h2', name: 'AI 学习' },
+        { id: 'h3', name: '内容输出' },
+        { id: 'h4', name: '运动打卡' },
+        { id: 'h5', name: '每日复盘' }
+      ],
+      checks: {},
+      weekOffset: 0,
+      prompts: [
+        { id: uid(), title: '标题工厂', tag: '标题', text: '围绕主题「{主题}」，生成 10 个适合小红书的标题。要求：具体、有信息增量、不夸张，每个标题不超过 20 字，并标注适用场景。' },
+        { id: uid(), title: '长文拆短', tag: '改写', text: '把下面这篇长文拆成 5 条独立的社交平台短内容，每条包含一个钩子、一个核心观点和一个行动建议。\n\n原文：{内容}' },
+        { id: uid(), title: '口播脚本', tag: '脚本', text: '以「{主题}」为主题，写一段 60 秒口播脚本。结构：3 秒钩子 + 3 个要点 + 一句行动号召，语言口语化。' },
+        { id: uid(), title: '风格改写', tag: '改写', text: '将以下内容改写为「真诚分享经验」的语气，保留全部事实，删掉空话和套话，段落控制在 3 行以内。\n\n内容：{内容}' },
+        { id: uid(), title: '每日复盘', tag: '复盘', text: '根据我今天完成的事项，做一次日复盘：1）今天最有价值的产出；2）一个可以改进的流程；3）明天最重要的一件事。\n\n今日事项：{内容}' }
+      ],
+      tools: [
+        { id: uid(), name: 'ChatGPT', url: 'https://chat.openai.com/', mark: 'GPT', color: '#10a37f' },
+        { id: uid(), name: 'Claude', url: 'https://claude.ai/', mark: 'Cl', color: '#d97757' },
+        { id: uid(), name: '豆包', url: 'https://www.doubao.com/', mark: '豆', color: '#6c5ce7' },
+        { id: uid(), name: '通义千问', url: 'https://tongyi.aliyun.com/', mark: '通', color: '#4b6bf5' },
+        { id: uid(), name: '秘塔搜索', url: 'https://metaso.cn/', mark: '秘', color: '#2563eb' },
+        { id: uid(), name: 'Notion', url: 'https://www.notion.so/', mark: 'N', color: '#374151' },
+        { id: uid(), name: 'Canva', url: 'https://www.canva.cn/', mark: 'C', color: '#14b8a6' },
+        { id: uid(), name: '公众号', url: 'https://mp.weixin.qq.com/', mark: '微', color: '#22c55e' }
+      ]
+    };
+  }
+
+  function load() {
+    var d = defaults();
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (!raw) return d;
+      var saved = JSON.parse(raw);
+      if (!saved || typeof saved !== 'object') return d;
+      Object.keys(d).forEach(function (k) {
+        if (saved[k] !== undefined && saved[k] !== null) d[k] = saved[k];
+      });
+    } catch (e) {
+      console.warn('读取本地数据失败，使用默认数据：', e);
+    }
+    return d;
+  }
+
+  var state = load();
+  var todoFilter = 'all';
+  var topicFilter = 'all';
+  var promptTag = 'all';
+  var toastTimer = null;
+
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(state));
+    } catch (e) {
+      console.warn('本地数据保存失败：', e);
+      toast('保存失败：浏览器可能禁用了本地存储');
+    }
+  }
+
+  function toast(msg) {
+    var el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2200);
+  }
+
+  function tick() {
+    var d = new Date();
+    $('#todayDate').textContent = d.getFullYear() + '年' + (d.getMonth() + 1) + '月' + d.getDate() + '日 ' + weekNames[d.getDay()];
+    $('#todayClock').textContent = pad(d.getHours()) + ':' + pad(d.getMinutes()) + ' · 保持节奏';
+    var quotes = [
+      '保持专注，复利会替你说话。',
+      '先完成，再完美；先发布，再迭代。',
+      '把学到的东西写出来，知识才真正属于你。',
+      '一个人的公司，靠系统而不是靠意志力运转。',
+      '今天的一小步，是内容复利的第一块砖。',
+      'AI 是杠杆，判断力才是支点。'
+    ];
+    var start = new Date(d.getFullYear(), 0, 0);
+    var dayIndex = Math.floor((d - start) / 86400000);
+    $('#focusQuote').textContent = quotes[dayIndex % quotes.length];
+  }
+
+  function doneCount() {
+    return state.todos.filter(function (t) { return t.done; }).length;
+  }
+
+  function renderStats() {
+    var done = doneCount();
+    var total = state.todos.length;
+    var pct = total ? Math.round(done / total * 100) : 0;
+    $('#statFocus').textContent = state.focus.text.trim().length;
+    $('#statTodo').textContent = done + '/' + total;
+    $('#statTopic').textContent = state.topics.length;
+    var monday = addDays(mondayOf(new Date()), state.weekOffset * 7);
+    var weekDone = 0, weekTotal = state.habits.length * 7;
+    for (var i = 0; i < 7; i++) {
+      var list = state.checks[iso(addDays(monday, i))] || [];
+      weekDone += list.length;
+    }
+    $('#statHabit').textContent = weekDone + '/' + weekTotal;
+    $('#focusPercent').textContent = pct + '%';
+    $('#focusBar').style.width = pct + '%';
+    $('#focusDetail').textContent = done + ' / ' + total + ' 项待办已完成';
+  }
+
+  function renderFocus() {
+    var area = $('#focusText');
+    if (document.activeElement !== area) area.value = state.focus.text;
+    $('#focusMood').value = state.focus.mood || 'steady';
+  }
+
+  function renderTodos() {
+    var list = state.todos.filter(function (t) {
+      return todoFilter === 'all' || (todoFilter === 'done' ? t.done : !t.done);
+    });
+    var el = $('#todoList');
+    if (!list.length) {
+      el.innerHTML = '<li class="empty">这里还没有待办，添加一项开始吧</li>';
+    } else {
+      el.innerHTML = list.map(function (t) {
+        return '<li class="todo-item' + (t.done ? ' done' : '') + '" data-id="' + esc(t.id) + '">' +
+          '<button class="checkbox' + (t.done ? ' done' : '') + '" data-action="toggle" aria-label="切换完成">' + icon('i-check') + '</button>' +
+          '<span class="item-text">' + esc(t.text) + '</span>' +
+          '<span class="tag ' + esc(t.priority) + '">' + (priorityMap[t.priority] || '中') + '</span>' +
+          '<button class="icon-btn" data-action="del" aria-label="删除">' + icon('i-trash', 'sm') + '</button></li>';
+      }).join('');
+    }
+    $('#todoCount').textContent = '共 ' + state.todos.length + ' 项 · 已完成 ' + doneCount() + ' 项';
+    document.querySelectorAll('#todoFilters .filter-btn').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.filter === todoFilter);
+    });
+    renderStats();
+  }
+
+  function renderTopics() {
+    var list = state.topics.filter(function (t) {
+      return topicFilter === 'all' || t.status === topicFilter;
+    });
+    var el = $('#topicList');
+    if (!list.length) {
+      el.innerHTML = '<li class="empty">这个状态下还没有选题</li>';
+      return;
+    }
+    el.innerHTML = list.map(function (t) {
+      return '<li class="topic-item" data-id="' + esc(t.id) + '">' +
+        '<div class="topic-body"><div class="topic-title">' + esc(t.title) + '</div>' +
+        '<div class="topic-sub"><span class="chip">' + esc(t.platform) + '</span></div></div>' +
+        '<select class="topic-status" aria-label="选题状态">' +
+        Object.keys(statusMap).map(function (k) {
+          return '<option value="' + k + '"' + (t.status === k ? ' selected' : '') + '>' + statusMap[k] + '</option>';
+        }).join('') + '</select>' +
+        '<button class="icon-btn" data-action="del" aria-label="删除">' + icon('i-trash', 'sm') + '</button></li>';
+    }).join('');
+  }
+
+  function streakOf(habitId) {
+    var d = new Date();
+    d.setHours(0, 0, 0, 0);
+    if ((state.checks[iso(d)] || []).indexOf(habitId) < 0) d = addDays(d, -1);
+    var n = 0;
+    for (var i = 0; i < 60; i++) {
+      if ((state.checks[iso(d)] || []).indexOf(habitId) >= 0) { n++; d = addDays(d, -1); }
+      else break;
+    }
+    return n;
+  }
+
+  function renderHabits() {
+    var monday = addDays(mondayOf(new Date()), state.weekOffset * 7);
+    var sunday = addDays(monday, 6);
+    $('#weekLabel').textContent = (monday.getMonth() + 1) + '/' + monday.getDate() + ' - ' + (sunday.getMonth() + 1) + '/' + sunday.getDate();
+    var head = '<div class="habit-row">' +
+      '<div class="habit-head" style="text-align:left">习惯</div>' +
+      dayNames.map(function (name, i) {
+        var d = addDays(monday, i);
+        return '<div class="habit-head">' + name + '<b>' + d.getDate() + '</b></div>';
+      }).join('') +
+      '<div class="habit-head">连续</div></div>';
+    var rows = state.habits.map(function (h) {
+      var cells = '';
+      for (var i = 0; i < 7; i++) {
+        var date = iso(addDays(monday, i));
+        var on = (state.checks[date] || []).indexOf(h.id) >= 0;
+        cells += '<button class="habit-cell' + (on ? ' on' : '') + '" data-habit="' + esc(h.id) + '" data-date="' + date + '" aria-label="打卡 ' + esc(h.name) + ' ' + date + '">' + icon('i-check') + '</button>';
+      }
+      return '<div class="habit-row">' +
+        '<div class="habit-name"><span title="' + esc(h.name) + '">' + esc(h.name) + '</span>' +
+        '<button class="icon-btn" data-action="del-habit" data-id="' + esc(h.id) + '" aria-label="删除习惯">' + icon('i-trash', 'sm') + '</button></div>' +
+        cells + '<div class="streak">' + streakOf(h.id) + ' 天</div></div>';
+    }).join('');
+    $('#habitGrid').innerHTML = head + (state.habits.length ? rows : '<div class="empty">还没有习惯，在下方添加一个</div>');
+    renderStats();
+  }
+
+  function copyText(text) {
+    var done = function () { toast('已复制到剪贴板'); };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback() {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        done();
+      } catch (e) {
+        toast('复制失败，请手动选择文本');
+      }
+    }
+  }
+
+  function renderPrompts() {
+    var list = state.prompts.filter(function (p) { return promptTag === 'all' || p.tag === promptTag; });
+    var el = $('#promptList');
+    if (!list.length) {
+      el.innerHTML = '<div class="empty" style="grid-column:1/-1">这个分类下还没有指令</div>';
+      return;
+    }
+    el.innerHTML = list.map(function (p) {
+      return '<div class="prompt-item" data-id="' + esc(p.id) + '">' +
+        '<div class="prompt-top"><b>' + esc(p.title) + '</b>' +
+        '<button class="icon-btn" data-action="del" aria-label="删除指令">' + icon('i-trash', 'sm') + '</button></div>' +
+        '<div class="prompt-text">' + esc(p.text) + '</div>' +
+        '<div class="prompt-foot"><span class="prompt-tag">' + esc(p.tag) + '</span>' +
+        '<button class="copy-btn" data-action="copy">' + icon('i-copy', 'sm') + '复制</button></div></div>';
+    }).join('');
+    document.querySelectorAll('#promptFilters .filter-btn').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.tag === promptTag);
+    });
+  }
+
+  function renderTools() {
+    var el = $('#toolGrid');
+    if (!state.tools.length) {
+      el.innerHTML = '<div class="empty" style="grid-column:1/-1">还没有工具入口</div>';
+      return;
+    }
+    el.innerHTML = state.tools.map(function (t, i) {
+      var color = /^#[0-9a-fA-F]{6}$/.test(t.color) ? t.color : palette[i % palette.length];
+      return '<div class="tool-tile" data-id="' + esc(t.id) + '">' +
+        '<a class="tool-link" href="' + esc(t.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(t.name) + '">' +
+        '<span class="tool-mark" style="background:' + color + '">' + esc(t.mark) + '</span>' +
+        '<span class="tool-name">' + esc(t.name) + '</span></a>' +
+        '<button class="icon-btn tool-del" data-action="del-tool" aria-label="删除工具">' + icon('i-trash', 'sm') + '</button></div>';
+    }).join('');
+  }
+
+  function renderAll() {
+    renderFocus();
+    renderTodos();
+    renderTopics();
+    renderHabits();
+    renderPrompts();
+    renderTools();
+    renderStats();
+  }
+
+  /* ---------- 事件绑定 ---------- */
+  $('#focusText').addEventListener('input', function () {
+    state.focus.text = this.value;
+    save();
+    renderStats();
+  });
+  $('#focusMood').addEventListener('change', function () {
+    state.focus.mood = this.value;
+    save();
+  });
+
+  $('#todoForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = $('#todoInput');
+    var text = input.value.trim();
+    if (!text) { toast('请先输入待办内容'); return; }
+    state.todos.unshift({ id: uid(), text: text, priority: $('#todoPriority').value, done: false });
+    input.value = '';
+    save();
+    renderTodos();
+  });
+  $('#todoFilters').addEventListener('click', function (e) {
+    var b = e.target.closest('.filter-btn');
+    if (!b) return;
+    todoFilter = b.dataset.filter;
+    renderTodos();
+  });
+  $('#todoList').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-action]');
+    if (!b) return;
+    var id = b.closest('li').dataset.id;
+    var idx = state.todos.findIndex(function (t) { return t.id === id; });
+    if (idx < 0) return;
+    if (b.dataset.action === 'toggle') state.todos[idx].done = !state.todos[idx].done;
+    if (b.dataset.action === 'del') state.todos.splice(idx, 1);
+    save();
+    renderTodos();
+  });
+
+  $('#topicForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = $('#topicInput');
+    var title = input.value.trim();
+    if (!title) { toast('请先输入选题'); return; }
+    state.topics.unshift({ id: uid(), title: title, platform: $('#topicPlatform').value, status: 'idea' });
+    input.value = '';
+    save();
+    renderTopics();
+    renderStats();
+  });
+  $('#topicFilter').addEventListener('change', function () {
+    topicFilter = this.value;
+    renderTopics();
+  });
+  $('#topicList').addEventListener('change', function (e) {
+    if (!e.target.classList.contains('topic-status')) return;
+    var id = e.target.closest('li').dataset.id;
+    var t = state.topics.find(function (x) { return x.id === id; });
+    if (!t) return;
+    t.status = e.target.value;
+    save();
+    if (topicFilter !== 'all') renderTopics();
+    toast('状态已更新为「' + statusMap[t.status] + '」');
+  });
+  $('#topicList').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-action="del"]');
+    if (!b) return;
+    var id = b.closest('li').dataset.id;
+    state.topics = state.topics.filter(function (t) { return t.id !== id; });
+    save();
+    renderTopics();
+    renderStats();
+  });
+
+  $('#habitGrid').addEventListener('click', function (e) {
+    var cell = e.target.closest('.habit-cell');
+    if (cell) {
+      var date = cell.dataset.date;
+      var hid = cell.dataset.habit;
+      var arr = state.checks[date] || [];
+      var i = arr.indexOf(hid);
+      if (i >= 0) arr.splice(i, 1); else arr.push(hid);
+      if (arr.length) state.checks[date] = arr; else delete state.checks[date];
+      save();
+      renderHabits();
+      return;
+    }
+    var del = e.target.closest('[data-action="del-habit"]');
+    if (!del) return;
+    var id = del.dataset.id;
+    state.habits = state.habits.filter(function (h) { return h.id !== id; });
+    Object.keys(state.checks).forEach(function (d) {
+      state.checks[d] = state.checks[d].filter(function (x) { return x !== id; });
+      if (!state.checks[d].length) delete state.checks[d];
+    });
+    save();
+    renderHabits();
+  });
+  $('#habitForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = $('#habitInput');
+    var name = input.value.trim();
+    if (!name) { toast('请先输入习惯名称'); return; }
+    if (state.habits.length >= 12) { toast('习惯不宜过多，最多 12 项'); return; }
+    state.habits.push({ id: 'h' + uid(), name: name });
+    input.value = '';
+    save();
+    renderHabits();
+  });
+  $('#weekPrev').addEventListener('click', function () { state.weekOffset--; save(); renderHabits(); });
+  $('#weekNext').addEventListener('click', function () { state.weekOffset++; save(); renderHabits(); });
+
+  $('#promptToggle').addEventListener('click', function () {
+    $('#promptForm').classList.toggle('show');
+    if ($('#promptForm').classList.contains('show')) $('#promptTitle').focus();
+  });
+  $('#promptForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var title = $('#promptTitle').value.trim();
+    var text = $('#promptBody').value.trim();
+    if (!title || !text) { toast('请填写指令名称和内容'); return; }
+    state.prompts.unshift({ id: uid(), title: title, text: text, tag: '自定义' });
+    $('#promptTitle').value = '';
+    $('#promptBody').value = '';
+    this.classList.remove('show');
+    promptTag = 'all';
+    save();
+    renderPrompts();
+    toast('指令已保存');
+  });
+  $('#promptFilters').addEventListener('click', function (e) {
+    var b = e.target.closest('.filter-btn');
+    if (!b) return;
+    promptTag = b.dataset.tag;
+    renderPrompts();
+  });
+  $('#promptList').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-action]');
+    if (!b) return;
+    var card = b.closest('.prompt-item');
+    var id = card.dataset.id;
+    var p = state.prompts.find(function (x) { return x.id === id; });
+    if (!p) return;
+    if (b.dataset.action === 'copy') { copyText(p.text); return; }
+    state.prompts = state.prompts.filter(function (x) { return x.id !== id; });
+    save();
+    renderPrompts();
+  });
+
+  $('#toolForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = $('#toolName').value.trim();
+    var url = $('#toolUrl').value.trim();
+    if (!name || !url) { toast('请填写工具名称和网址'); return; }
+    if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
+    try { new URL(url); } catch (err) { toast('网址格式不正确'); return; }
+    state.tools.push({ id: uid(), name: name, url: url, mark: name.slice(0, 2), color: palette[state.tools.length % palette.length] });
+    $('#toolName').value = '';
+    $('#toolUrl').value = '';
+    save();
+    renderTools();
+    toast('工具入口已添加');
+  });
+  $('#toolGrid').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-action="del-tool"]');
+    if (!b) return;
+    e.preventDefault();
+    var id = b.closest('.tool-tile').dataset.id;
+    state.tools = state.tools.filter(function (t) { return t.id !== id; });
+    save();
+    renderTools();
+  });
+
+  $('#resetBtn').addEventListener('click', function () {
+    if (!window.confirm('确定要重置全部数据吗？此操作不可撤销。')) return;
+    try { localStorage.removeItem(KEY); } catch (e) { console.warn(e); }
+    state = defaults();
+    todoFilter = 'all'; topicFilter = 'all'; promptTag = 'all';
+    save();
+    renderAll();
+    toast('已恢复默认数据');
+  });
+
+  /* ---------- 启动 ---------- */
+  tick();
+  renderAll();
+  setInterval(tick, 30000);
+})();
+</script>
+</body>
+</html>

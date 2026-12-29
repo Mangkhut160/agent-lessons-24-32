@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="590" viewBox="0 0 1240 590"><defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#3b82f6"/>
+  </marker>
+</defs><rect width="1240" height="590" fill="#ffffff"/><text x="28" y="30" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="start" font-weight="700">图 8  queryModel() 请求管道与重试</text>
+<rect x="28.0" y="52" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="40.0" y="64" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="52.0" y="81" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">1</text>
+<text x="146.4" y="90" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">熔断开关</text>
+<text x="146.4" y="116" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">Opus 过载时实时禁用</text>
+<rect x="268.8" y="52" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="280.8" y="64" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="292.8" y="81" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">2</text>
+<text x="387.20000000000005" y="90" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">Beta 组装</text>
+<text x="387.20000000000005" y="116" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">合并请求头</text>
+<rect x="509.6" y="52" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="521.6" y="64" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="533.6" y="81" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">3</text>
+<text x="628.0" y="90" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">工具过滤</text>
+<text x="628.0" y="116" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">就近工具按需注入</text>
+<rect x="750.4000000000001" y="52" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="762.4000000000001" y="64" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="774.4000000000001" y="81" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">4</text>
+<text x="868.8000000000001" y="90" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">Schema 构建</text>
+<text x="868.8000000000001" y="116" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">并行生成工具定义</text>
+<rect x="991.2" y="52" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="1003.2" y="64" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="1015.2" y="81" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">5</text>
+<text x="1109.6000000000001" y="90" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">消息规范化</text>
+<text x="1109.6000000000001" y="116" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">对齐 API 格式</text>
+<line x1="248.8" y1="95.0" x2="264.8" y2="95.0" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="489.6" y1="95.0" x2="505.6" y2="95.0" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="730.4000000000001" y1="95.0" x2="746.4000000000001" y2="95.0" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="971.2" y1="95.0" x2="987.2" y2="95.0" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="28.0" y="170" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="40.0" y="182" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="52.0" y="199" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">10</text>
+<text x="146.4" y="208" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">输出</text>
+<text x="146.4" y="234" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">AssistantMessage</text>
+<rect x="268.8" y="170" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="280.8" y="182" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="292.8" y="199" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">9</text>
+<text x="387.20000000000005" y="208" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">SSE 流</text>
+<text x="387.20000000000005" y="234" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">绕过 SDK 的 O(n²) 解析</text>
+<rect x="509.6" y="170" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="521.6" y="182" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="533.6" y="199" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">8</text>
+<text x="628.0" y="208" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">withRetry</text>
+<text x="628.0" y="234" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">按键错码选择恢复策略</text>
+<rect x="750.4000000000001" y="170" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="762.4000000000001" y="182" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="774.4000000000001" y="199" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">7</text>
+<text x="868.8000000000001" y="208" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">请求构建</text>
+<text x="868.8000000000001" y="234" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">回包捕获完整上下文</text>
+<rect x="991.2" y="170" width="220.8" height="86" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<rect x="1003.2" y="182" width="24" height="24" rx="12" fill="#d8e7fd"/>
+<text x="1015.2" y="199" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="700">6</text>
+<text x="1109.6000000000001" y="208" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">Beta 锁存</text>
+<text x="1109.6000000000001" y="234" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">一旦开启不再翻转</text>
+<line x1="264.8" y1="213.0" x2="252.8" y2="213.0" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="505.6" y1="213.0" x2="493.6" y2="213.0" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="746.4000000000001" y1="213.0" x2="734.4000000000001" y2="213.0" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="1101.6000000000001" y1="138" x2="1101.6000000000001" y2="170" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="28" y="296" width="1184" height="218" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="620" y="330" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">withRetry 策略矩阵</text>
+<rect x="56.0" y="354" width="362.6666666666667" height="64" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="72.0" y="380" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="start" font-weight="600">429 速率限制</text>
+<text x="72.0" y="404" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="start" font-weight="400">retry-after 或快速模式冷却</text>
+<rect x="438.6666666666667" y="354" width="362.6666666666667" height="64" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="454.6666666666667" y="380" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="start" font-weight="600">529 过载</text>
+<text x="454.6666666666667" y="404" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="start" font-weight="400">最多 3 次 · 随后降级 Sonnet</text>
+<rect x="821.3333333333334" y="354" width="362.6666666666667" height="64" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="837.3333333333334" y="380" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="start" font-weight="600">401 / 403</text>
+<text x="837.3333333333334" y="404" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="start" font-weight="400">刷新 OAuth token 后重试</text>
+<rect x="56.0" y="434" width="362.6666666666667" height="64" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="72.0" y="460" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="start" font-weight="600">prompt-too-long</text>
+<text x="72.0" y="484" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="start" font-weight="400">触发紧急压缩</text>
+<rect x="438.6666666666667" y="434" width="362.6666666666667" height="64" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="454.6666666666667" y="460" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="start" font-weight="600">ECONNRESET</text>
+<text x="454.6666666666667" y="484" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="start" font-weight="400">禁用 keep-alive 后重试</text>
+<rect x="821.3333333333334" y="434" width="362.6666666666667" height="64" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="837.3333333333334" y="460" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="start" font-weight="600">后台查询 529</text>
+<text x="837.3333333333334" y="484" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="start" font-weight="400">立即放弃 · 避免放大</text>
+<line x1="28" y1="552" x2="68" y2="552" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<text x="78" y="557" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">正向流程 / 数据流</text>
+<line x1="268" y1="552" x2="308" y2="552" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#ar)"/>
+<text x="318" y="557" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">回流 / 反馈</text>
+<rect x="428" y="543" width="18" height="18" rx="4" fill="#1e3a8a"/>
+<text x="454" y="557" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">关键决策节点</text></svg>

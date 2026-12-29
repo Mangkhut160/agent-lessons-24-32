@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect width="900" height="430" fill="#ffffff"/>
+
+  <!-- 上：错误做法 -->
+  <text x="30" y="40" font-size="15" fill="#d94f4f" font-weight="600">错误：把分镜图直接当首帧</text>
+
+  <rect x="30" y="58" width="120" height="34" rx="5" fill="#fdeeee" stroke="#efc0c0"/>
+  <text x="90" y="80" font-size="13" fill="#1f2329" text-anchor="middle">分镜图取「已进巷」</text>
+
+  <line x1="150" y1="75" x2="186" y2="75" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <rect x="190" y="58" width="150" height="60" rx="6" fill="#f7f8fa" stroke="#d3d8e0"/>
+  <text x="265" y="84" font-size="13" fill="#1f2329" text-anchor="middle">① 主角在巷子里</text>
+  <text x="265" y="104" font-size="12" fill="#8a8f98" text-anchor="middle">起点被设成了终点</text>
+
+  <line x1="340" y1="88" x2="386" y2="88" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <rect x="390" y="58" width="150" height="60" rx="6" fill="#f7f8fa" stroke="#d3d8e0"/>
+  <text x="465" y="84" font-size="13" fill="#1f2329" text-anchor="middle">② 从巷子里倒退</text>
+  <text x="465" y="104" font-size="12" fill="#8a8f98" text-anchor="middle">再走到路口</text>
+
+  <line x1="540" y1="88" x2="586" y2="88" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <rect x="590" y="58" width="150" height="60" rx="6" fill="#f7f8fa" stroke="#d3d8e0"/>
+  <text x="665" y="84" font-size="13" fill="#1f2329" text-anchor="middle">③ 重新走进巷子</text>
+  <text x="665" y="104" font-size="12" fill="#8a8f98" text-anchor="middle">动作方向整个反了</text>
+
+  <text x="760" y="94" font-size="13" fill="#d94f4f">观众一眼看出</text>
+
+  <!-- 下：正确做法 -->
+  <text x="30" y="200" font-size="15" fill="#2f7d32" font-weight="600">正确：用第一个子镜头重新生成首帧</text>
+
+  <rect x="30" y="218" width="120" height="34" rx="5" fill="#eef7ee" stroke="#bcdcbd"/>
+  <text x="90" y="240" font-size="13" fill="#1f2329" text-anchor="middle">首帧取「远处走来」</text>
+
+  <line x1="150" y1="235" x2="186" y2="235" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <rect x="190" y="218" width="150" height="60" rx="6" fill="#f7f8fa" stroke="#d3d8e0"/>
+  <text x="265" y="244" font-size="13" fill="#1f2329" text-anchor="middle">① 主角从远处走来</text>
+  <text x="265" y="264" font-size="12" fill="#8a8f98" text-anchor="middle">片段从这里开始</text>
+
+  <line x1="340" y1="248" x2="386" y2="248" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <rect x="390" y="218" width="150" height="60" rx="6" fill="#f7f8fa" stroke="#d3d8e0"/>
+  <text x="465" y="244" font-size="13" fill="#1f2329" text-anchor="middle">② 经过路口</text>
+  <text x="465" y="264" font-size="12" fill="#8a8f98" text-anchor="middle">方向、视线延续</text>
+
+  <line x1="540" y1="248" x2="586" y2="248" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <rect x="590" y="218" width="150" height="60" rx="6" fill="#f7f8fa" stroke="#d3d8e0"/>
+  <text x="665" y="244" font-size="13" fill="#1f2329" text-anchor="middle">③ 走进巷子</text>
+  <text x="665" y="264" font-size="12" fill="#8a8f98" text-anchor="middle">这一镜的落点</text>
+
+  <text x="760" y="254" font-size="13" fill="#2f7d32">运镜方向正确</text>
+
+  <!-- 底部说明 -->
+  <line x1="30" y1="310" x2="870" y2="310" stroke="#e5e8ee"/>
+  <text x="30" y="338" font-size="13" fill="#1f2329">同一镜，同一段分镜文字，只因为首帧取的位置不同，出来的片段一正一反。</text>
+  <text x="30" y="364" font-size="13" fill="#1f2329">分镜图给的是这一镜最有张力的那一瞬，它往往落在片段的后面。首帧要的是这一镜的第一瞬。</text>
+  <text x="30" y="390" font-size="13" fill="#8a8f98">代价：多一次首帧生成；换来的是一次方向错误的重抽。</text>
+
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a8f98"/>
+    </marker>
+  </defs>
+</svg>

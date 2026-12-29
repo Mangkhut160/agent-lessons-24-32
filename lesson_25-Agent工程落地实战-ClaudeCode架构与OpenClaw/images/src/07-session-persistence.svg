@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="590" viewBox="0 0 1240 590"><defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#3b82f6"/>
+  </marker>
+</defs><rect width="1240" height="590" fill="#ffffff"/><text x="28" y="30" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="start" font-weight="700">图 7  会话持久化：parent-UUID 链与恢复</text>
+<rect x="28.0" y="56" width="170" height="70" rx="10" fill="#e9f2fe" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="113.0" y="82" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">msg-A</text>
+<text x="113.0" y="106" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">user</text>
+<rect x="230.8" y="56" width="170" height="70" rx="10" fill="#e9f2fe" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="315.8" y="82" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">msg-B</text>
+<text x="315.8" y="106" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">assistant</text>
+<line x1="198.0" y1="91" x2="226.8" y2="91" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="433.6" y="56" width="170" height="70" rx="10" fill="#e9f2fe" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="518.6" y="82" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">msg-C</text>
+<text x="518.6" y="106" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">user</text>
+<line x1="400.8" y1="91" x2="429.6" y2="91" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="636.4000000000001" y="56" width="170" height="70" rx="10" fill="#e9f2fe" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="721.4000000000001" y="82" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">msg-D</text>
+<text x="721.4000000000001" y="106" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">assistant</text>
+<line x1="603.6" y1="91" x2="632.4000000000001" y2="91" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="839.2" y="56" width="170" height="70" rx="10" fill="#e9f2fe" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="924.2" y="82" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">msg-E</text>
+<text x="924.2" y="106" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">user</text>
+<line x1="806.4000000000001" y1="91" x2="835.2" y2="91" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="1042.0" y="56" width="170" height="70" rx="10" fill="#e9f2fe" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="1127.0" y="82" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">msg-F</text>
+<text x="1127.0" y="106" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">assistant</text>
+<line x1="1009.2" y1="91" x2="1038.0" y2="91" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<text x="620" y="44" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">每条消息带 parent 指针，指向它的父消息</text>
+<rect x="493.6" y="176" width="170" height="70" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6" stroke-dasharray="7 6"/>
+<text x="578.6" y="216" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">msg-D'</text>
+<rect x="703.6" y="176" width="170" height="70" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6" stroke-dasharray="7 6"/>
+<text x="788.6" y="216" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">msg-E'</text>
+<line x1="663.6" y1="211" x2="699.6" y2="211" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="913.6" y="176" width="170" height="70" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6" stroke-dasharray="7 6"/>
+<text x="998.6" y="216" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">msg-F'</text>
+<line x1="873.6" y1="211" x2="909.6" y2="211" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="518.6" y1="126" x2="578.6" y2="176" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<text x="588.6" y="158" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#3b82f6" text-anchor="start" font-weight="400">fork 分叉</text>
+<text x="620" y="286" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="14" fill="#5b6b82" text-anchor="middle" font-weight="400">链的恢复：沿 parentUuid 从叶节点遍历到根，再反转成时间顺序</text>
+<line x1="28" y1="312" x2="1212" y2="312" stroke="#cfe0fa" stroke-width="1.4"/>
+<rect x="28.0" y="340" width="158.85714285714286" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="107.42857142857143" y="372" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="600">parseJSONL</text>
+<text x="107.42857142857143" y="398" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">读入全部条目</text>
+<line x1="186.85714285714286" y1="378" x2="194.85714285714286" y2="378" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="198.85714285714286" y="340" width="158.85714285714286" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="278.2857142857143" y="372" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="16" fill="#1e3a8a" text-anchor="middle" font-weight="600">重建保留段</text>
+<text x="278.2857142857143" y="398" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">压缩后恢复链</text>
+<line x1="357.7142857142857" y1="378" x2="365.7142857142857" y2="378" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="369.7142857142857" y="340" width="158.85714285714286" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="449.14285714285717" y="372" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="middle" font-weight="600">删除 snip</text>
+<text x="449.14285714285717" y="398" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">移除后重放</text>
+<line x1="528.5714285714286" y1="378" x2="536.5714285714286" y2="378" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="540.5714285714286" y="340" width="158.85714285714286" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="620.0" y="372" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="16" fill="#1e3a8a" text-anchor="middle" font-weight="600">找叶节点</text>
+<text x="620.0" y="398" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">最新的末端链</text>
+<line x1="699.4285714285714" y1="378" x2="707.4285714285714" y2="378" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="711.4285714285714" y="340" width="158.85714285714286" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="790.8571428571429" y="372" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="16" fill="#1e3a8a" text-anchor="middle" font-weight="600">遍历链</text>
+<text x="790.8571428571429" y="398" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">叶到根再反转</text>
+<line x1="870.2857142857143" y1="378" x2="878.2857142857143" y2="378" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="882.2857142857143" y="340" width="158.85714285714286" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="961.7142857142858" y="372" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="16" fill="#1e3a8a" text-anchor="middle" font-weight="600">补并行结果</text>
+<text x="961.7142857142858" y="398" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">恢复遗留分支</text>
+<line x1="1041.142857142857" y1="378" x2="1049.142857142857" y2="378" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="1053.142857142857" y="340" width="158.85714285714286" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="1132.5714285714284" y="372" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="16" fill="#1e3a8a" text-anchor="middle" font-weight="600">检测中断</text>
+<text x="1132.5714285714284" y="398" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="12" fill="#5b6b82" text-anchor="middle" font-weight="400">判断轮次是否完成</text>
+<line x1="1132.5714285714284" y1="416" x2="1132.5714285714284" y2="452" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="520" y="452" width="692" height="62" rx="10" fill="#e9f2fe" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="866" y="491" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">完整对话链 · 继续当前会话</text>
+<line x1="28" y1="556" x2="68" y2="556" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<text x="78" y="561" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">正向流程 / 数据流</text>
+<line x1="268" y1="556" x2="308" y2="556" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#ar)"/>
+<text x="318" y="561" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">回流 / 反馈</text>
+<rect x="428" y="547" width="18" height="18" rx="4" fill="#1e3a8a"/>
+<text x="454" y="561" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">关键决策节点</text></svg>

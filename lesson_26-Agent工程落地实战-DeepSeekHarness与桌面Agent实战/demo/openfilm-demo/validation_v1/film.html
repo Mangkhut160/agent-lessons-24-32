@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<style>
+  .bg {
+    object-fit: cover;
+    scale: 1.28;
+    filter: blur(36px) brightness(.56) saturate(.9);
+  }
+  .fg {
+    object-fit: contain;
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 6px;
+    box-shadow: 0 24px 72px rgba(0,0,0,.55);
+  }
+</style>
+</head>
+<body>
+  <section id="overlay">
+    <iframe id="titles" src="overlay.html#t=0,9" at="0" style="left:0; top:0; width:1080px; height:1920px"></iframe>
+  </section>
+  <section id="footage">
+    <video id="shot-01" src="assets/clip-01-bbb-meadow.mp4#t=2,5" at="0" class="fg" style="left:0; top:656px; width:1080px; height:608px"></video>
+    <video id="shot-02" src="assets/clip-02-bbb-bunny-meadow.mp4#t=3,6" at="3" class="fg" style="left:0; top:656px; width:1080px; height:608px"></video>
+    <video id="shot-03" src="assets/clip-03-bbb-bunny-butterfly.mp4#t=1.5,4.5" at="6" class="fg" style="left:0; top:656px; width:1080px; height:608px"></video>
+  </section>
+  <section id="background">
+    <video id="bg-01" src="assets/clip-01-bbb-meadow.mp4#t=2,5" at="0" muted class="bg" style="left:0; top:0; width:1080px; height:1920px"></video>
+    <video id="bg-02" src="assets/clip-02-bbb-bunny-meadow.mp4#t=3,6" at="3" muted class="bg" style="left:0; top:0; width:1080px; height:1920px"></video>
+    <video id="bg-03" src="assets/clip-03-bbb-bunny-butterfly.mp4#t=1.5,4.5" at="6" muted class="bg" style="left:0; top:0; width:1080px; height:1920px"></video>
+  </section>
+</body>
+</html>

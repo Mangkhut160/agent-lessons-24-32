@@ -1,0 +1,21 @@
+registration_id,name,phone,email,status,reason
+R001,陈晨,13800001001,chen@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 1 位，进入确认名单（容量 10）
+R002,林晓,138-0000-1002,lin@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 2 位，进入确认名单（容量 10）
+R003,王磊,138 0000 1002,wanglei@example.com,duplicate,手机号与 R002 重复（规范化后 13800001002），保留较早的有效报名 R002
+R004,赵敏,13800001,zhao@example.com,needs_fix,手机号无效：去空格/连字符后为 '13800001'，不符合 11 位大陆号码（1[3-9] 开头）
+R005,周宁,13900001005,zhou@example.com,waitlist,支付状态为 pending，进入候补且不占用确认名额
+R006,何川,13700001006,he@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 3 位，进入确认名单（容量 10）
+R007,郑可,13600001007,zheng@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 4 位，进入确认名单（容量 10）
+R008,孙悦,13500001008,sun@example.com,excluded,支付状态为 unpaid，不进入名单
+R009,刘洋,13400001009,liu@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 5 位，进入确认名单（容量 10）
+R010,吴迪,13300001010,wu@example.com,excluded,支付状态为 refunded，不进入名单
+R011,唐宁,13200001011,tang@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 6 位，进入确认名单（容量 10）
+R012,顾言,13100001012,gu@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 7 位，进入确认名单（容量 10）
+R013,韩梅,13000001013,han@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 8 位，进入确认名单（容量 10）
+R014,彭博,13900001014,peng@example.com,waitlist,支付状态为 pending，进入候补且不占用确认名额
+R015,沈思,13800001015,shen@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 9 位，进入确认名单（容量 10）
+R016,许诺,13700001016,xu[at]example.com,needs_fix,邮箱格式无效，无法作为有效联系方式
+R017,罗佳,13600001017,luo@example.com,confirmed,已支付且联系方式有效；按报名时间排序为第 10 位，进入确认名单（容量 10）
+R018,方舟,13500001018,fang@example.com,excluded,支付状态为 unpaid，不进入名单
+R019,高远,13400001019,gao@example.com,waitlist,已支付但确认名额已满（付费有效报名排序第 11 位），进入候补
+R020,苏晴,13300001020,su@example.com,waitlist,已支付但确认名额已满（付费有效报名排序第 12 位），进入候补

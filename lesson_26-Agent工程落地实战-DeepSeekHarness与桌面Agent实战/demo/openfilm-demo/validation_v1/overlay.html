@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; background: transparent; }
+  * { box-sizing: border-box; }
+  .shade-top, .shade-bottom { position: absolute; left: 0; width: 1080px; pointer-events: none; }
+  .shade-top { top: 0; height: 260px; background: linear-gradient(to bottom, rgba(0,0,0,.52), rgba(0,0,0,0)); }
+  .shade-bottom { bottom: 0; height: 300px; background: linear-gradient(to top, rgba(0,0,0,.58), rgba(0,0,0,0)); }
+  #title {
+    position: absolute; top: 92px; left: 0; width: 1080px; text-align: center;
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-size: 62px; font-weight: 600; letter-spacing: .08em; color: #fff;
+    text-shadow: 0 6px 28px rgba(0,0,0,.55);
+  }
+  #caption {
+    position: absolute; bottom: 118px; left: 50%; translate: -50% 0;
+    padding: 18px 36px; border-radius: 999px;
+    background: rgba(8, 12, 18, .46); border: 1px solid rgba(255,255,255,.2);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-size: 34px; font-weight: 500; letter-spacing: .02em; color: #fff;
+    white-space: nowrap; text-shadow: 0 2px 10px rgba(0,0,0,.45);
+  }
+</style>
+</head>
+<body>
+  <div class="shade-top"></div>
+  <div class="shade-bottom"></div>
+  <div id="title">AI 剪辑技能验证</div>
+  <div id="caption">素材 01 / clip-01-bbb-meadow.mp4</div>
+  <script type="module">
+    const labels = [
+      '素材 01 / clip-01-bbb-meadow.mp4',
+      '素材 02 / clip-02-bbb-bunny-meadow.mp4',
+      '素材 03 / clip-03-bbb-bunny-butterfly.mp4',
+    ];
+    const caption = document.getElementById('caption');
+    window.film = {
+      duration: 9,
+      frame(t) {
+        const i = t < 3 ? 0 : t < 6 ? 1 : 2;
+        const text = labels[i];
+        if (caption.textContent !== text) caption.textContent = text;
+      },
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect width="1000" height="520" fill="#ffffff"/>
+
+  <!-- 列标题 -->
+  <text x="55" y="66" font-size="13" fill="#8a8f98" text-anchor="middle">输入</text>
+  <text x="155" y="66" font-size="13" fill="#8a8f98" text-anchor="middle">文本理解</text>
+  <text x="295" y="66" font-size="13" fill="#8a8f98" text-anchor="middle">剧本层</text>
+  <text x="470" y="66" font-size="13" fill="#8a8f98" text-anchor="middle">拆分产物</text>
+  <text x="635" y="66" font-size="13" fill="#8a8f98" text-anchor="middle">生成模型</text>
+  <text x="800" y="66" font-size="13" fill="#8a8f98" text-anchor="middle">产物与资产</text>
+
+  <!-- 输入 -->
+  <rect x="20" y="222" width="70" height="56" rx="6" fill="#f2f4f7" stroke="#d3d8e0"/>
+  <text x="55" y="246" font-size="13" fill="#1f2329" text-anchor="middle">小说</text>
+  <text x="55" y="264" font-size="11" fill="#8a8f98" text-anchor="middle">梗概、需求</text>
+
+  <!-- 大模型 -->
+  <rect x="115" y="222" width="80" height="56" rx="6" fill="#e8eefc" stroke="#b7c9f0"/>
+  <text x="155" y="255" font-size="13" fill="#1f2329" text-anchor="middle">大模型</text>
+  <line x1="90" y1="250" x2="111" y2="250" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <!-- 剧本层 -->
+  <rect x="225" y="92" width="140" height="386" rx="8" fill="#fdf6ec" stroke="#e6c99a"/>
+  <text x="295" y="120" font-size="14" fill="#1f2329" text-anchor="middle" font-weight="600">剧本</text>
+  <text x="295" y="140" font-size="11" fill="#8a8f98" text-anchor="middle">按场次切分</text>
+  <text x="295" y="230" font-size="11" fill="#8a8f98" text-anchor="middle">统一入口</text>
+  <text x="295" y="248" font-size="11" fill="#8a8f98" text-anchor="middle">场次 · 人物</text>
+  <text x="295" y="266" font-size="11" fill="#8a8f98" text-anchor="middle">冲突 · 基调</text>
+  <text x="295" y="420" font-size="11" fill="#8a8f98" text-anchor="middle">所有下游依据</text>
+  <line x1="195" y1="250" x2="221" y2="250" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <!-- 拆分产物 -->
+  <rect x="395" y="95" width="150" height="52" rx="6" fill="#fff6e6" stroke="#f0d3a0"/>
+  <text x="470" y="126" font-size="13" fill="#1f2329" text-anchor="middle">角色初始形象设计</text>
+
+  <rect x="395" y="225" width="150" height="52" rx="6" fill="#fff6e6" stroke="#f0d3a0"/>
+  <text x="470" y="248" font-size="13" fill="#1f2329" text-anchor="middle">分镜</text>
+  <text x="470" y="266" font-size="11" fill="#8a8f98" text-anchor="middle">画面 + 镜头语言</text>
+
+  <path d="M365,240 L378,240 L378,121 L391,121" fill="none" stroke="#8a8f98" marker-end="url(#a)"/>
+  <line x1="365" y1="251" x2="391" y2="251" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <!-- 生成模型 -->
+  <rect x="575" y="95" width="120" height="52" rx="6" fill="#eef7ee" stroke="#bcdcbd"/>
+  <text x="635" y="126" font-size="13" fill="#1f2329" text-anchor="middle">文生图模型</text>
+
+  <rect x="575" y="225" width="120" height="52" rx="6" fill="#eef7ee" stroke="#bcdcbd"/>
+  <text x="635" y="256" font-size="13" fill="#1f2329" text-anchor="middle">生图模型</text>
+
+  <line x1="545" y1="121" x2="571" y2="121" stroke="#8a8f98" marker-end="url(#a)"/>
+  <line x1="545" y1="251" x2="571" y2="251" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <!-- 产物与资产 -->
+  <rect x="725" y="95" width="150" height="52" rx="6" fill="#fdeeee" stroke="#efc0c0"/>
+  <text x="800" y="126" font-size="13" fill="#1f2329" text-anchor="middle">角色形象图</text>
+
+  <rect x="725" y="225" width="150" height="52" rx="6" fill="#fdeeee" stroke="#efc0c0"/>
+  <text x="800" y="256" font-size="13" fill="#1f2329" text-anchor="middle">分镜图（1080P）</text>
+
+  <rect x="725" y="320" width="150" height="48" rx="6" fill="#eef7ee" stroke="#bcdcbd"/>
+  <text x="800" y="349" font-size="13" fill="#1f2329" text-anchor="middle">生视频模型</text>
+
+  <rect x="725" y="415" width="150" height="48" rx="6" fill="#fdeeee" stroke="#efc0c0"/>
+  <text x="800" y="444" font-size="13" fill="#1f2329" text-anchor="middle">分镜视频片段</text>
+
+  <line x1="695" y1="121" x2="721" y2="121" stroke="#8a8f98" marker-end="url(#a)"/>
+  <line x1="695" y1="251" x2="721" y2="251" stroke="#8a8f98" marker-end="url(#a)"/>
+  <line x1="800" y1="277" x2="800" y2="316" stroke="#8a8f98" marker-end="url(#a)"/>
+  <line x1="800" y1="368" x2="800" y2="411" stroke="#8a8f98" marker-end="url(#a)"/>
+
+  <!-- 分镜的镜头语言直接进入生视频模型 -->
+  <path d="M470,277 V344 H721" fill="none" stroke="#8a8f98" marker-end="url(#a)"/>
+  <text x="560" y="335" font-size="11" fill="#8a8f98">镜头语言</text>
+
+  <!-- 角色图复用 -->
+  <path d="M725,121 H690 V251 H699" fill="none" stroke="#d94f4f" stroke-dasharray="5 4" marker-end="url(#r)"/>
+  <path d="M875,121 H890 V344 H879" fill="none" stroke="#d94f4f" stroke-dasharray="5 4" marker-end="url(#r)"/>
+
+  <text x="900" y="200" font-size="12" fill="#d94f4f">同一张角色图</text>
+  <text x="900" y="218" font-size="12" fill="#d94f4f">被两类模型</text>
+  <text x="900" y="236" font-size="12" fill="#d94f4f">反复引用</text>
+
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a8f98"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d94f4f"/>
+    </marker>
+  </defs>
+</svg>

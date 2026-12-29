@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "dataset": "流浪地球-第二章-逃逸时代",
+  "datasetPath": "../materials/data/流浪地球-第二章-逃逸时代",
+  "rawTextPath": "../materials/data/流浪地球-第二章-逃逸时代/流浪地球-第一章-逃逸时代.txt",
+  "rawPartTextPath": "../materials/data/流浪地球-第二章-逃逸时代/流浪地球-第一章-逃逸时代-part.txt",
+  "storyboardMarkdownPath": "../materials/data/流浪地球-第二章-逃逸时代/流浪地球第一章-逃逸时代.md",
+  "project": {
+    "name": "流浪地球·逃逸时代",
+    "genre": "科幻",
+    "stylePreset": "写实",
+    "aspectRatio": "9:16"
+  },
+  "scenes": [
+    {
+      "number": 1,
+      "key": "场景1",
+      "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1",
+      "title": "地下城入口",
+      "location": "F112 地下城入口",
+      "time": "岩浆渗入警报之后",
+      "characters": [
+        "我",
+        "加代子",
+        "小女孩"
+      ],
+      "conflict": "撤离通道拥挤，加代子与众人必须在封闭前进入地下城。",
+      "summary": "我和加代子随撤离人群抵达地下城入口，微弱灯光下，铁门与通道充满紧迫感。",
+      "body": "警报在城市上空回荡。我和加代子跟着人群走向半开的铁门，通道里的灯光忽明忽暗。身后不断有人催促，小女孩紧紧抓住大人的手，众人在沉默与拥挤中等待进入地下城。",
+      "subshots": [
+        {
+          "key": "s1",
+          "number": 1,
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s1",
+          "start": 0.0,
+          "end": 10.017,
+          "duration": 10.017,
+          "description": "拍摄景别为中景，人物景别为全身，视角为侧面，地下城入口处，加代子跟着众人经过半开着的铁门，通道的镜头灯光微弱，加代子，一位20-30岁的年轻女性幸存者",
+          "shotSize": "中景",
+          "cameraAngle": null,
+          "cameraMove": null,
+          "shotType": null,
+          "dialogueType": "none",
+          "dialogue": "",
+          "images": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s1/jimeng-2025-06-25-998-拍摄景别为中景，人物景别为全身，视角为侧面，地下城入口处，加代子跟着众人经过半开着的铁门，通道的镜头灯光微弱，加代子，一位20-30岁的年轻女性幸存者.jpeg",
+              "description": "拍摄景别为中景，人物景别为全身，视角为侧面，地下城入口处，加代子跟着众人经过半开着的铁门，通道的镜头灯光微弱，加代子，一位20-30岁的年轻女性幸存者",
+              "width": 2304,
+              "height": 1728,
+              "mimeType": "image/jpeg"
+            }
+          ],
+          "videos": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s1/1-1.mp4",
+              "duration": 10.017,
+              "mimeType": "video/mp4"
+            },
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s1/jimeng-2025-06-25-548-视频风格：赛博朋克，画面高清无损。 镜头1：全景，静止镜头，3s，地下城入口处，加代子走进半开着的铁门，通道的镜头灯光微弱，镜头切换； 镜头2：中景，推.mp4",
+              "duration": 10.032,
+              "mimeType": "video/mp4"
+            }
+          ]
+        },
+        {
+          "key": "s2",
+          "number": 2,
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s2",
+          "start": 10.017,
+          "end": 20.034,
+          "duration": 10.017,
+          "description": "拍摄景别为全景，地下城内，主角、加代子和众人聚集在一起，一起抬头望着天花板，背景的地下城墙壁上有震动引起的灰尘飘落，主角，35岁左右的男性角色身着",
+          "shotSize": "全景",
+          "cameraAngle": null,
+          "cameraMove": null,
+          "shotType": null,
+          "dialogueType": "none",
+          "dialogue": "",
+          "images": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s2/jimeng-2025-06-25-999-拍摄景别为全景，地下城内，主角、加代子和众人聚集在一起，一起抬头望着天花板，背景的地下城墙壁上有震动引起的灰尘飘落，主角，35岁左右的男性角色身着.jpeg",
+              "description": "拍摄景别为全景，地下城内，主角、加代子和众人聚集在一起，一起抬头望着天花板，背景的地下城墙壁上有震动引起的灰尘飘落，主角，35岁左右的男性角色身着",
+              "width": 1472,
+              "height": 1104,
+              "mimeType": "image/jpeg"
+            }
+          ],
+          "videos": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s2/1-2.mp4",
+              "duration": 10.017,
+              "mimeType": "video/mp4"
+            },
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s2/jimeng-2025-06-25-549-视频风格：赛博朋克，画面高清无损。 镜头1：全景，镜头上移，3s，地下城内，众人聚集，一起抬头望着天花板，上面有震动引起的灰尘飘落，镜头切换； 镜头2：.mp4",
+              "duration": 10.032,
+              "mimeType": "video/mp4"
+            }
+          ]
+        },
+        {
+          "key": "s3",
+          "number": 3,
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s3",
+          "start": 20.034,
+          "end": 30.051,
+          "duration": 10.017,
+          "description": "拍摄景别为中景，视角为侧视，地下城内，主角、加代子坐在地上，周围是同样席地而坐的众人，灯光忽明忽暗，主角，35岁左右的男性角色，身着联合政府军服，",
+          "shotSize": "中景",
+          "cameraAngle": "侧视",
+          "cameraMove": null,
+          "shotType": null,
+          "dialogueType": "none",
+          "dialogue": "",
+          "images": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s3/jimeng-2025-06-26-1000-拍摄景别为中景，视角为侧视，地下城内，主角、加代子坐在地上，周围是同样席地而坐的众人，灯光忽明忽暗，主角，35岁左右的男性角色，身着联合政府军服，.png",
+              "description": "拍摄景别为中景，视角为侧视，地下城内，主角、加代子坐在地上，周围是同样席地而坐的众人，灯光忽明忽暗，主角，35岁左右的男性角色，身着联合政府军服，",
+              "width": 2304,
+              "height": 1728,
+              "mimeType": "image/png"
+            }
+          ],
+          "videos": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景1/s3/1-3.mp4",
+              "duration": 10.017,
+              "mimeType": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "key": "场景2",
+      "path": "../materials/data/流浪地球-第二章-逃逸时代/场景2",
+      "title": "冰封街道",
+      "location": "冰封的城市街道",
+      "time": "逃逸时代的漫长寒夜",
+      "characters": [
+        "我",
+        "加代子"
+      ],
+      "conflict": "城市已被冰封，我和加代子需要找到仍可通行的地下入口。",
+      "summary": "我们站在冰封的街边，加代子从方形通道入口走出，周围只剩高楼与冰凌。",
+      "body": "街道被厚冰覆盖，幸存的高楼孤立在灰白色的雾气里。我停在方形通道入口旁，看着加代子沿阶梯走出。寒冷让每一次呼吸都结成白霜，我们必须在道路彻底封闭前确认下一步方向。",
+      "subshots": [
+        {
+          "key": "s1",
+          "number": 1,
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/场景2/s1",
+          "start": 0.0,
+          "end": 10.017,
+          "duration": 10.017,
+          "description": "拍摄景别为近景，正面镜头，主角站在街边，周围的城市都被冰封了，地面上有个方形的通道入口，加代子正从里面走出，露出半个身形，主角，35岁左右的男性角",
+          "shotSize": "近景",
+          "cameraAngle": "正面镜头",
+          "cameraMove": null,
+          "shotType": null,
+          "dialogueType": "none",
+          "dialogue": "",
+          "images": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景2/s1/jimeng-2025-06-26-1002-拍摄景别为近景，正面镜头，主角站在街边，周围的城市都被冰封了，地面上有个方形的通道入口，加代子正从里面走出，露出半个身形，主角，35岁左右的男性角.png",
+              "description": "拍摄景别为近景，正面镜头，主角站在街边，周围的城市都被冰封了，地面上有个方形的通道入口，加代子正从里面走出，露出半个身形，主角，35岁左右的男性角",
+              "width": 3840,
+              "height": 2880,
+              "mimeType": "image/png"
+            },
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景2/s1/jimeng-2025-06-26-1003-拍摄景别为近景，正面镜头，主角站在街边，周围的城市都被冰封了，地面上有个方形的通道入口，加代子正从里面走出，露出半个身形，主角，35岁左右的男性角.jpeg",
+              "description": "拍摄景别为近景，正面镜头，主角站在街边，周围的城市都被冰封了，地面上有个方形的通道入口，加代子正从里面走出，露出半个身形，主角，35岁左右的男性角",
+              "width": 3840,
+              "height": 2880,
+              "mimeType": "image/jpeg"
+            }
+          ],
+          "videos": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景2/s1/2-1.mp4",
+              "duration": 10.017,
+              "mimeType": "video/mp4"
+            }
+          ]
+        },
+        {
+          "key": "s3",
+          "number": 3,
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/场景2/s3",
+          "start": 10.017,
+          "end": 20.034,
+          "duration": 10.017,
+          "description": "拍摄景别为全景，冰面覆盖整个城市的景象，幸存高楼孤立矗立，挂满冰凌柱，寒冷、孤寂，艺术风格为赛博朋克风格，高细节、写实、超清，不变形",
+          "shotSize": "全景",
+          "cameraAngle": null,
+          "cameraMove": null,
+          "shotType": null,
+          "dialogueType": "none",
+          "dialogue": "",
+          "images": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景2/s3/jimeng-2025-06-26-1004-拍摄景别为全景，冰面覆盖整个城市的景象，幸存高楼孤立矗立，挂满冰凌柱，寒冷、孤寂，艺术风格为赛博朋克风格，高细节、写实、超清，不变形.png",
+              "description": "拍摄景别为全景，冰面覆盖整个城市的景象，幸存高楼孤立矗立，挂满冰凌柱，寒冷、孤寂，艺术风格为赛博朋克风格，高细节、写实、超清，不变形",
+              "width": 3840,
+              "height": 2880,
+              "mimeType": "image/png"
+            }
+          ],
+          "videos": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景2/s3/2-3.mp4",
+              "duration": 10.017,
+              "mimeType": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "key": "场景3",
+      "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3",
+      "title": "夜航机舱",
+      "location": "飞往亚洲的飞机机舱",
+      "time": "穿越小行星带期间",
+      "characters": [
+        "我",
+        "加代子",
+        "演讲者",
+        "最高执政官"
+      ],
+      "conflict": "舷窗外一片黑暗，机身震动引发乘客不安，前方仍有未知的航程。",
+      "summary": "我和加代子并排坐在昏暗机舱中，前排乘客探头望向窗外，广播里的消息让气氛更加凝重。",
+      "body": "飞机穿过浓稠的黑暗，舷窗外看不到星光。机舱内光线昏暗，我握住加代子的手，前排乘客纷纷探头张望。广播中断续传来演讲者的声音，最高执政官的公告随后响起，每个人都在等待穿过小行星带的消息。",
+      "subshots": [
+        {
+          "key": "s1",
+          "number": 1,
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3/s1",
+          "start": 0.0,
+          "end": 10.017,
+          "duration": 10.017,
+          "description": "拍摄景别为中景，侧面镜头，飞机舷窗外浓稠黑暗，机舱内整体光线昏暗，主角和加代子并排坐在座位上，主角，35岁左右的男性角色，身着联合政府军服，外表疲",
+          "shotSize": "中景",
+          "cameraAngle": "侧面镜头",
+          "cameraMove": null,
+          "shotType": null,
+          "dialogueType": "none",
+          "dialogue": "",
+          "images": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3/s1/jimeng-2025-06-26-1006-拍摄景别为中景，侧面镜头，飞机舷窗外浓稠黑暗，机舱内整体光线昏暗，主角和加代子并排坐在座位上，主角，35岁左右的男性角色，身着联合政府军服，外表疲.png",
+              "description": "拍摄景别为中景，侧面镜头，飞机舷窗外浓稠黑暗，机舱内整体光线昏暗，主角和加代子并排坐在座位上，主角，35岁左右的男性角色，身着联合政府军服，外表疲",
+              "width": 2304,
+              "height": 1728,
+              "mimeType": "image/png"
+            }
+          ],
+          "videos": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3/s1/3-1.mp4",
+              "duration": 10.017,
+              "mimeType": "video/mp4"
+            }
+          ]
+        },
+        {
+          "key": "s4",
+          "number": 4,
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3/s4",
+          "start": 10.017,
+          "end": 20.034,
+          "duration": 10.017,
+          "description": "拍摄景别为中景，侧面镜头，机舱内光线昏暗，舷窗外一片黑暗，前排乘客们纷纷探头往窗外看，彼此交头接耳，艺术风格为赛博朋克风格，高细节、写实、超清，",
+          "shotSize": "中景",
+          "cameraAngle": "侧面镜头",
+          "cameraMove": null,
+          "shotType": null,
+          "dialogueType": "none",
+          "dialogue": "",
+          "images": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3/s4/jimeng-2025-06-26-1007-拍摄景别为中景，侧面镜头，机舱内光线昏暗，舷窗外一片黑暗，前排乘客们纷纷探头往窗外看，彼此交头接耳，艺术风格为赛博朋克风格，高细节、写实、超清，.png",
+              "description": "拍摄景别为中景，侧面镜头，机舱内光线昏暗，舷窗外一片黑暗，前排乘客们纷纷探头往窗外看，彼此交头接耳，艺术风格为赛博朋克风格，高细节、写实、超清，",
+              "width": 3840,
+              "height": 2880,
+              "mimeType": "image/png"
+            }
+          ],
+          "videos": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3/s4/3-4.mp4",
+              "duration": 10.017,
+              "mimeType": "video/mp4"
+            }
+          ]
+        },
+        {
+          "key": "s5",
+          "number": 5,
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3/s5",
+          "start": 20.034,
+          "end": 30.051,
+          "duration": 10.017,
+          "description": "拍摄景别为近景，侧面镜头，机舱内光线昏暗，主角眼神专注地看着飞机舷窗外，嘴角微微",
+          "shotSize": "近景",
+          "cameraAngle": "侧面镜头",
+          "cameraMove": null,
+          "shotType": null,
+          "dialogueType": "none",
+          "dialogue": "",
+          "images": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3/s5/jimeng-2025-06-26-3608-拍摄景别为近景，侧面镜头，机舱内光线昏暗，主角眼神专注地看着飞机舷窗外，嘴角微微....png",
+              "description": "拍摄景别为近景，侧面镜头，机舱内光线昏暗，主角眼神专注地看着飞机舷窗外，嘴角微微",
+              "width": 2304,
+              "height": 1728,
+              "mimeType": "image/png"
+            }
+          ],
+          "videos": [
+            {
+              "path": "../materials/data/流浪地球-第二章-逃逸时代/场景3/s5/3-5.mp4",
+              "duration": 10.017,
+              "mimeType": "video/mp4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "name": "我",
+      "aliases": [
+        "主角"
+      ],
+      "description": "第一人称叙述者，约三十五岁，身着联合政府军服，神情疲惫但坚定。",
+      "appearanceOrder": 0,
+      "portraits": [
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/我/1.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "我定妆候选 1"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/我/2.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "我定妆候选 2"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/我/3.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "我定妆候选 3"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/我/4.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "我定妆候选 4"
+        }
+      ]
+    },
+    {
+      "name": "加代子",
+      "aliases": [
+        "山彬加代子"
+      ],
+      "description": "山彬加代子，二十至三十岁的年轻女性，幸存者，与我一同穿越冰原与夜航。",
+      "appearanceOrder": 1,
+      "portraits": [
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/加代子/1.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "加代子定妆候选 1"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/加代子/2.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "加代子定妆候选 2"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/加代子/3.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "加代子定妆候选 3"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/加代子/4.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "加代子定妆候选 4"
+        }
+      ]
+    },
+    {
+      "name": "小女孩",
+      "aliases": [],
+      "description": "撤离人群中的小女孩，身形娇小，神情紧张，跟随大人进入地下城。",
+      "appearanceOrder": 2,
+      "portraits": [
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/小女孩/1.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "小女孩定妆候选 1"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/小女孩/2.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "小女孩定妆候选 2"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/小女孩/3.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "小女孩定妆候选 3"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/小女孩/4.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "小女孩定妆候选 4"
+        }
+      ]
+    },
+    {
+      "name": "演讲者",
+      "aliases": [
+        "广播演讲者"
+      ],
+      "description": "联合政府广播中的演讲者，声音沉稳，在危机中向公众通报局势。",
+      "appearanceOrder": 3,
+      "portraits": [
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/演讲者/1.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "演讲者定妆候选 1"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/演讲者/2.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "演讲者定妆候选 2"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/演讲者/3.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "演讲者定妆候选 3"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/演讲者/4.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "演讲者定妆候选 4"
+        }
+      ]
+    },
+    {
+      "name": "最高执政官",
+      "aliases": [
+        "执政官"
+      ],
+      "description": "联合政府最高执政官，通过广播发布紧急公告，形象庄重而克制。",
+      "appearanceOrder": 4,
+      "portraits": [
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/最高执政官/1.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "最高执政官定妆候选 1"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/最高执政官/2.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "最高执政官定妆候选 2"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/最高执政官/3.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "最高执政官定妆候选 3"
+        },
+        {
+          "path": "../materials/data/流浪地球-第二章-逃逸时代/形象图/最高执政官/4.jpg",
+          "width": 720,
+          "height": 1280,
+          "description": "最高执政官定妆候选 4"
+        }
+      ]
+    }
+  ],
+  "acceptanceScene": {
+    "number": 4,
+    "title": "验收样例·连续镜头",
+    "location": "复用素材的验收摄影棚",
+    "time": "演示时间线",
+    "characters": [
+      "我",
+      "加代子",
+      "小女孩",
+      "演讲者",
+      "最高执政官"
+    ],
+    "conflict": "用四段连续视频与十二个子分镜验证表格、时间轴和素材引用。",
+    "summary": "场景4仅用于 AC 验收与演示，复用场景1至3的图片和视频，不引入新的原始素材。",
+    "body": "这是专为验收构造的第四场。四个脚本各包含三个连续子分镜，所有画面和视频均复用既有夹具，用于检查时间区间、首帧、视频回挂和版本引用。",
+    "scriptCount": 4,
+    "subshotsPerScript": 3,
+    "reuseExistingAssets": true
+  }
+}

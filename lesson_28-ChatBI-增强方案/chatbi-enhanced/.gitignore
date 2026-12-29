@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/*.db
+eval_results.json
+.DS_Store
+milvus/volumes/

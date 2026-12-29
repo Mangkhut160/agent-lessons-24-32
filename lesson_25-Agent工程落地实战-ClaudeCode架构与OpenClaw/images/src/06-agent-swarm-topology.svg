@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="660" viewBox="0 0 1240 660"><defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#3b82f6"/>
+  </marker>
+</defs><rect width="1240" height="660" fill="#ffffff"/><text x="28" y="30" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="15" fill="#1e3a8a" text-anchor="start" font-weight="700">图 6  Agent 集群拓扑与文件邮箱</text>
+<rect x="460" y="46" width="320" height="76" rx="12" fill="#1e3a8a"/>
+<text x="620" y="78" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="22" fill="#fff" text-anchor="middle" font-weight="600">Team Lead</text>
+<text x="620" y="104" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#dbeafe" text-anchor="middle" font-weight="400">协调器 · 综合引擎</text>
+<rect x="100" y="186" width="280" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="240" y="214" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="19" fill="#1e3a8a" text-anchor="middle" font-weight="600">researcher</text>
+<text x="240" y="240" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">并行查资料</text>
+<line x1="620" y1="122" x2="240" y2="186" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="480" y="186" width="280" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="620" y="214" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="19" fill="#1e3a8a" text-anchor="middle" font-weight="600">code-reviewer</text>
+<text x="620" y="240" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">并行审代码</text>
+<line x1="620" y1="122" x2="620" y2="186" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="860" y="186" width="280" height="76" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="1000" y="214" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="19" fill="#1e3a8a" text-anchor="middle" font-weight="600">test-runner</text>
+<text x="1000" y="240" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">并行跑测试</text>
+<line x1="620" y1="122" x2="1000" y2="186" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#ar)"/>
+<text x="620" y="300" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="14" fill="#5b6b82" text-anchor="middle" font-weight="400">SendMessage：私信 + 广播（to=「*」）</text>
+<rect x="28" y="320" width="1184" height="268" rx="10" fill="#f4f9ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="52" y="356" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="16" fill="#1e3a8a" text-anchor="start" font-weight="600">文件夹邮箱 · ~/.claude/teams/demo-team/</text>
+<text x="60" y="386" font-family="Menlo,monospace" font-size="13" fill="#334155" text-anchor="start">├── config.json</text>
+<text x="360" y="386" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">团队清单</text>
+<text x="60" y="410" font-family="Menlo,monospace" font-size="13" fill="#334155" text-anchor="start">├── inboxes/</text>
+<text x="60" y="434" font-family="Menlo,monospace" font-size="13" fill="#334155" text-anchor="start">│   ├── team-lead.jsonl</text>
+<text x="360" y="434" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">领导收件箱</text>
+<text x="60" y="458" font-family="Menlo,monospace" font-size="13" fill="#334155" text-anchor="start">│   ├── researcher.jsonl</text>
+<text x="360" y="458" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">worker 收件箱</text>
+<text x="60" y="482" font-family="Menlo,monospace" font-size="13" fill="#334155" text-anchor="start">│   └── test-runner.jsonl</text>
+<text x="360" y="482" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">worker 收件箱</text>
+<text x="60" y="506" font-family="Menlo,monospace" font-size="13" fill="#334155" text-anchor="start">└── tasks/</text>
+<text x="60" y="530" font-family="Menlo,monospace" font-size="13" fill="#334155" text-anchor="start">    ├── task-1.json</text>
+<text x="360" y="530" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">任务条目</text>
+<text x="60" y="554" font-family="Menlo,monospace" font-size="13" fill="#334155" text-anchor="start">    └── task-2.json</text>
+<text x="360" y="554" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">任务条目</text>
+<rect x="700" y="376" width="486" height="196" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="943" y="406" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="600">并发控制</text>
+<text x="943" y="436" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">file-lock + 指数退避</text>
+<text x="943" y="462" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">10 次重试 · 5~100ms 超时</text>
+<text x="943" y="488" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">多进程安全序列化写入</text>
+<text x="943" y="514" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="middle" font-weight="400">append 即完成 · 崩溃安全</text>
+<line x1="28" y1="628" x2="68" y2="628" stroke="#3b82f6" stroke-width="2" marker-end="url(#ar)"/>
+<text x="78" y="633" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">正向流程 / 数据流</text>
+<line x1="268" y1="628" x2="308" y2="628" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#ar)"/>
+<text x="318" y="633" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">回流 / 反馈</text>
+<rect x="428" y="619" width="18" height="18" rx="4" fill="#1e3a8a"/>
+<text x="454" y="633" font-family="'PingFang SC','Hiragino Sans GB','Heiti SC',sans-serif" font-size="13" fill="#5b6b82" text-anchor="start" font-weight="400">关键决策节点</text></svg>

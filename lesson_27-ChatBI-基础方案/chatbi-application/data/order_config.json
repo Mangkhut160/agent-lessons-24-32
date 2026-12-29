@@ -1,0 +1,36 @@
+{
+  "order_statuses": {
+    "values": ["pending", "paid", "shipped", "completed", "cancelled"],
+    "weights": [3, 5, 10, 80, 2]
+  },
+  "payment_methods": {
+    "values": ["alipay", "wechat", "credit_card", "bank_transfer"],
+    "weights": [40, 35, 20, 5]
+  },
+  "order_item_counts": {
+    "values": [1, 2, 3, 4, 5],
+    "weights": [35, 30, 20, 10, 5]
+  },
+  "quantity_choices": {
+    "values": [1, 2, 3, 4, 5],
+    "weights": [50, 25, 15, 7, 3]
+  },
+  "discount_choices": [0, 0, 0, 5, 10, 15, 20, 30, 50],
+  "vip_levels": {
+    "values": [0, 1, 2, 3],
+    "weights": [50, 30, 15, 5]
+  },
+  "rating_choices": {
+    "values": [1, 2, 3, 4, 5],
+    "weights": [3, 5, 12, 30, 50]
+  },
+  "product_status": {
+    "values": ["active", "inactive"],
+    "weights": [92, 8]
+  },
+  "phone_prefixes": [
+    "138", "139", "136", "137", "135", "158", "159", "188", "189",
+    "186", "185", "152", "153", "155", "156", "176", "177", "178"
+  ],
+  "email_domains": ["qq.com", "163.com", "126.com", "gmail.com", "outlook.com", "foxmail.com"]
+}

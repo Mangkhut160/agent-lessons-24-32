@@ -1,0 +1,21 @@
+registration_id,name,phone,email,payment_status,registered_at
+R001,陈晨,13800001001,chen@example.com,paid,2026-11-18 09:00
+R002,林晓,138-0000-1002,lin@example.com,paid,2026-11-18 09:05
+R003,王磊,138 0000 1002,wanglei@example.com,paid,2026-11-18 09:10
+R004,赵敏,13800001,zhao@example.com,paid,2026-11-18 09:15
+R005,周宁,13900001005,zhou@example.com,pending,2026-11-18 09:20
+R006,何川,13700001006,he@example.com,paid,2026-11-18 09:25
+R007,郑可,13600001007,zheng@example.com,paid,2026-11-18 09:30
+R008,孙悦,13500001008,sun@example.com,unpaid,2026-11-18 09:35
+R009,刘洋,13400001009,liu@example.com,paid,2026-11-18 09:40
+R010,吴迪,13300001010,wu@example.com,refunded,2026-11-18 09:45
+R011,唐宁,13200001011,tang@example.com,paid,2026-11-18 09:50
+R012,顾言,13100001012,gu@example.com,paid,2026-11-18 09:55
+R013,韩梅,13000001013,han@example.com,paid,2026-11-18 10:00
+R014,彭博,13900001014,peng@example.com,pending,2026-11-18 10:05
+R015,沈思,13800001015,shen@example.com,paid,2026-11-18 10:10
+R016,许诺,13700001016,xu[at]example.com,paid,2026-11-18 10:15
+R017,罗佳,13600001017,luo@example.com,paid,2026-11-18 10:20
+R018,方舟,13500001018,fang@example.com,unpaid,2026-11-18 10:25
+R019,高远,13400001019,gao@example.com,paid,2026-11-18 10:30
+R020,苏晴,13300001020,su@example.com,paid,2026-11-18 10:35
